@@ -20,6 +20,8 @@ Not sure? Start with beginner. Everything you set up there carries over.
 3. **Reviews your week.** Every Monday it shows you what got replies, compares the job descriptions, and suggests changes. Nothing changes until you approve it.
 4. **Drafts thank-you emails.** One short draft per interview, waiting in your Gmail.
 
+Each of these is a scheduled task, so you'll set up 3 scheduled tasks plus 1 optional one (the thank-you drafts). The setup chat creates them for you.
+
 It never signs in for you, never solves a CAPTCHA and never sends an email or message. You do that.
 
 ## Recommended add-ons
