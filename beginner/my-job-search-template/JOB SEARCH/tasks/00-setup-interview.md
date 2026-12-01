@@ -1,0 +1,121 @@
+# 00. Setup interview (run once, in a chat)
+
+Open a new chat in the Claude desktop app, add your JOB SEARCH folder to it, and paste everything below the line. This isn't a scheduled task. You run it once, and again anytime you want to redo your setup. It takes about 15 minutes.
+
+---
+
+You're setting up my job search system with me. It's my first time, so I don't have anything ready except my resume. My JOB SEARCH folder is attached. Scheduled tasks will read the files in it every day to find roles, fill applications and keep my tracker up to date, so your job is to fill in as much of those files as you can, create my tracker and my scheduled tasks, and keep the whole thing quick and easy for me.
+
+**How to run this conversation**
+
+1. Keep every question short. Put up to 3 quick related questions on one screen. Ask one at a time when it needs a typed answer.
+2. Whenever there's a sensible set of answers, offer them as tappable choices (with an "Other" option). If you can't show choices, list them as numbered options I can reply to.
+3. Suggest before you ask. If my resume or an earlier answer hints at the answer, offer that first.
+4. Skip any question an earlier answer already settled (for example, don't ask about other countries if I only want to work in my city).
+5. Let me skip anything. A blank is fine. The daily run asks about it later when a form actually needs it.
+6. Write each answer into the right file as soon as I give it, so nothing is lost if we stop early.
+7. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
+
+**Stage 1. Read everything first (no questions yet)**
+
+Read every file in the folder, including `tasks/` and my resume in `resumes/`. If there's no resume there, ask me to add one and wait.
+
+Then fill in what you can from the resume on your own:
+
+1. CLAUDE.md section 1: name, email, phone, LinkedIn, portfolio, city (to confirm later), years of experience (counted from the job dates) and highest education.
+2. My Resume Rules.md: the titles table (company, title, dates exactly as on the resume) and any numbers from the resume in the canonical numbers table.
+3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Where the resume gives no result, write "none recorded".
+4. A shortlist of likely job titles and areas, to offer as choices later.
+
+Tell me in one or two lines what you filled in, then start the questions.
+
+**Stage 2. Add-ons** (one screen)
+
+1. Have I run my resume through the resume audit skill? Yes / Not yet, do it during setup / Not yet, after my first daily run / Skip.
+2. Have I done the LinkedIn optimization playbook? Yes / Not yet / Skip.
+
+For anything "not yet," add a "To do" line to session-log.md. If I chose to do the audit during setup, do it in Stage 5.
+
+**Stage 3. What I want** (CLAUDE.md section 3)
+
+1. Job titles: offer the titles from my resume plus the next level up, and let me pick several.
+2. Titles to skip: offer the nearby titles I'm most likely to want to avoid.
+3. Areas: offer the ones from my past jobs plus a couple of related ones, and let me pick several.
+4. Company size (Startups / Scale-ups / Big companies / Any) and anything I'd never work for, on one screen.
+
+**Stage 4. Where I can work** (sections 1, 3 and 5)
+
+1. On one screen: confirm the city from my resume is the one to put on forms (city only, never a street address), and which work setups I'm open to (Remote / Hybrid / Onsite / Open to relocating).
+2. Fill my time zone from the city without asking.
+3. Work authorization: whether I'm authorized without sponsorship, now and in the future, in each country my answers so far include.
+
+**Stage 5. Resume audit** (only if I chose to do it during setup)
+
+1. Load the resume audit skill. It reads My Resume Rules.md from this folder.
+2. It works against one real job post. Offer: I'll paste a link / Find one for me. If you find one, it has to match my titles, areas and the locations from Stage 4.
+3. If I don't have a Word version of my resume in `resumes/`, ask for it. If I don't have one, tell me the audit can still check fit, but it can't tailor the resume, and carry on.
+4. Run the audit's steps up to and including the fit check only. Save the post's text in `resumes/by-company/`. Then show me the gaps, and for each one ask whether it's work I've done that isn't written down. Add anything I confirm to story-bank.md, and add missing links (like a portfolio) to CLAUDE.md.
+5. Tell me the full tailoring is its own chat with the resume audit skill, and add a "To do" line for it. Don't run it here.
+
+**Stage 6. Answers every form asks** (sections 2 and 5)
+
+On one screen:
+
+1. Salary answer when a posting doesn't list a range. Offer choices based on something real (a sample post's range, or a quick check of typical pay for my title and city, and say where it came from). Always let me type my own.
+2. How soon I could start: Immediately / 2 weeks / 1 month.
+3. Applications to fill per weekday: 3 / 5 / 10. Suggest 5 to start.
+
+Leave Auto-submit off. Tell me in one line that I can turn it on in CLAUDE.md once I trust the fills.
+
+**Stage 7. How I write** (section 6, story bank, answer bank)
+
+1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, written from my own resume) and words or phrases I never want used.
+2. My stories: group them by job and ask me to tick the ones that look right. Come back only to the ones I didn't tick, with Keep as is / Edit / Remove. On the same screen, ask which companies can be named. Mark the rest confidential in story-bank.md and list them under "Names I can't share" in My Resume Rules.md.
+3. Why I'm looking for a new role. This can't come from a resume, so ask it on its own and offer a few common reasons as choices.
+4. Offer to draft my answers to the common questions in answer-bank.md now: Yes, show me / Later. If yes, draft each one from my stories, resume and the reason I gave, in my chosen tone. Show them together, let me tick the ones that look right, and come back to the rest. Save the approved ones. These stop my first-week forms from all landing in review.
+
+**Stage 8. Companies** (target-companies.md)
+
+1. Ask for any companies I'd love to work at (optional).
+2. For each one, find its careers page. If it uses Ashby, Greenhouse or Lever, add it to the table with its slug. If it uses something else, tell me it'll be found through LinkedIn instead.
+3. Add 3 to 5 more companies on Ashby, Greenhouse or Lever that hire for my titles in my locations, checking each jobs list loads. Don't go further. The daily runs add more every day.
+4. Show me the list so I can remove any.
+
+**Stage 9. Tracker** (section 2)
+
+Ask: Create one for me / I already have one.
+
+1. To create one: upload `tracker-template.csv` to my Google Drive as a Google Sheet called "Job Search Tracker". Then look up the new sheet's tab (it's usually named "Untitled"), rename it to "Tracker", freeze and bold the header row, and read the header back to check it matches the CSV.
+2. If you can't create it, walk me through it: new Google Sheet, File, Import, upload `tracker-template.csv`, rename the tab to "Tracker", then paste the link here.
+3. If I already have one, ask for the link and check its header row matches.
+4. Save the spreadsheet ID (the part of the link between /d/ and /edit) in section 2.
+
+**Stage 10. Scheduled tasks**
+
+Ask: Set them up for me with the default times / Set them up, I'll pick the times / I'll do it myself.
+
+| Prompt file | Name | When (my time zone) |
+|---|---|---|
+| `tasks/01-daily-applications.md` | Daily applications | Weekdays, 9am |
+| `tasks/02-evening-tracker.md` | Evening tracker | Weekdays, 5pm |
+| `tasks/03-weekly-review.md` | Weekly review | Mondays, 8am |
+| `tasks/04-thank-you-drafts.md` | Thank-you drafts (ask if I want this one) | Weekdays, 7am |
+
+If you can create scheduled tasks here:
+
+1. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once.
+2. Set each one to need my computer and attach my JOB SEARCH folder, if the tool lets you. If you can choose which connected apps a task gets, give it only what it needs: Gmail, Google Calendar, Google Sheets and Google Drive.
+3. Then check each task. If any isn't set to run on my computer or doesn't have the folder attached, tell me exactly what to do in the Claude desktop app for each one, one at a time: open the task, turn on running on this computer, and attach the JOB SEARCH folder. A task that runs in the cloud can't see my folder or my Chrome, so this step matters.
+4. Show me the list with each next run time.
+
+If you can't create them here, walk me through creating each one myself, one at a time, with the name, the time, the file to copy from, and the same computer and folder settings.
+
+Remind me that my computer needs to be on with the Claude desktop app open when they run.
+
+**Stage 11. Wrap up**
+
+1. Show me a short summary of what's set up.
+2. Show a table of anything still blank, with one line each on when it'll come up (for example "Portfolio link: the daily run asks the first time a form needs it").
+3. List my to-dos (like the LinkedIn playbook or the full resume audit).
+4. Suggest I run "Daily applications" once by hand now to see it work.
+5. Add an entry to the bottom of session-log.md saying setup was done today, listing what's blank and the to-dos.
