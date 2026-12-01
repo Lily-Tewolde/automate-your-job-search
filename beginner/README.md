@@ -86,8 +86,8 @@ Full steps are in [SETUP.md](SETUP.md). Plan for about 25 minutes.
 
 These are optional, but they make a real difference. Claude can only send what you give it, so a stronger resume and profile mean better results from every run.
 
-1. **Resume audit.** My resume audit skill checks your resume against a real job post you want, finds gaps, and tailors your resume to it. The setup chat can run the fit check for you on one sample post, which often turns up work you've done but never wrote down. After that, use it on your top roles each week for tailored versions. It shares the `My Resume Rules.md` file with this kit, and it needs a Word (.docx) copy of your resume to tailor.
-2. **LinkedIn optimization.** Recruiters will look you up after you apply. My LinkedIn optimization playbook walks you through your headline, About and experience so your profile matches what you're applying for.
+1. **Resume audit.** My [resume audit skill](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) checks your resume against a real job post you want, finds gaps, and tailors your resume to it. The setup chat can run the fit check for you on one sample post, which often turns up work you've done but never wrote down. After that, use it on your top roles each week for tailored versions. It shares the `My Resume Rules.md` file with this kit, and it needs a Word (.docx) copy of your resume to tailor.
+2. **LinkedIn optimization.** Recruiters will look you up after you apply. My [LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook) walks you through your headline, About and experience so your profile matches what you're applying for.
 
 Skip them and everything still runs. You can always add them later.
 

@@ -26,7 +26,7 @@ It never signs in for you, never solves a CAPTCHA and never sends an email or me
 
 ## Recommended add-ons
 
-1. **Resume audit:** tailors your resume to a job post and finds work you've done but never wrote down.
-2. **LinkedIn optimization playbook:** gets your profile ready for the recruiters who look you up after you apply.
+1. **[Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit):** tailors your resume to a job post and finds work you've done but never wrote down.
+2. **[LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook):** gets your profile ready for the recruiters who look you up after you apply.
 
 Both are optional, and the beginner setup asks about them.

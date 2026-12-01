@@ -4,8 +4,8 @@ About 25 minutes. Most of it is one chat with Claude.
 
 ## Before you start (recommended)
 
-1. **Audit your resume** with my resume audit skill.
-2. **Optimize your LinkedIn** with my LinkedIn optimization playbook.
+1. **Audit your resume** with my [resume audit skill](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit).
+2. **Optimize your LinkedIn** with my [LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook).
 
 Both are optional. The setup chat asks about them too. It can run the audit's fit check for you against one sample post, and add anything else to your to-do list.
 
