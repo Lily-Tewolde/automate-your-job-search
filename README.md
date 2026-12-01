@@ -30,3 +30,7 @@ It never signs in for you, never solves a CAPTCHA and never sends an email or me
 2. **[LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook):** gets your profile ready for the recruiters who look you up after you apply.
 
 Both are optional, and the beginner setup asks about them.
+
+---
+
+Made by [Lily Tewolde](https://github.com/Lily-Tewolde). Free to share and adapt under [CC BY 4.0](LICENSE), just credit me.
