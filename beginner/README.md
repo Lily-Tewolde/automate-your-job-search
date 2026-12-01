@@ -17,7 +17,7 @@ No code. Just a folder of files and a few scheduled tasks in Claude.
 3. **Reviews your week (Mondays).** Claude looks at what got replies and what didn't, compares the job descriptions, and suggests changes. Nothing changes until you approve it.
 4. **Drafts thank-you emails (interview days, optional).** One short thank-you draft per interview, waiting in your Gmail drafts.
 
-Each of these is a scheduled task, so you'll set up 3 scheduled tasks plus 1 optional one. The setup chat creates them for you.
+Each of these is a scheduled task, so you'll set up 3 scheduled tasks plus 1 optional one. The setup chat creates them for you, or walks you through it if it can't.
 
 ## How it works
 
