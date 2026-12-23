@@ -1,16 +1,16 @@
 # Automate your job search with Claude
 
+> **Pasted this link into Claude?** You're in the right place. The guide Claude follows is [`start-here.md`](https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md). Claude reads it, tells you in a few sentences what the kit does, and asks one question: are you on a paid Claude plan? Nothing is set up, searched, filled or sent until you've done the setup.
+
 This is the job search setup I use every week, cleaned up so you can use it too.
 
 Claude finds roles that actually fit you, fills in the applications, keeps your tracker up to date from your inbox, reviews what's working every Monday and drafts your thank-you emails. You read everything first, and you're the one who presses submit and send.
 
 ## Start here
 
-**Are you on a paid Claude plan?** That's the first question, and the only one to answer for now. The kit is free, but running it needs a paid plan (Pro or higher), because the free plan doesn't have scheduled tasks or form filling in Chrome.
+**Are you on a paid Claude plan?** The kit is free, but running it needs a paid plan (Pro or higher), because the free plan doesn't have scheduled tasks or form filling in Chrome.
 
-If yes, the next step is [downloading the kit](beginner/SETUP.md#1-copy-the-folder-to-your-computer). Claude walks you through the rest, one step at a time. There's nothing else to choose yet: the beginner version is the one that's ready.
-
-You can also paste the link to this page into Claude and say "help me set this up". It starts with the same question. Nothing is set up, searched, filled or sent until you've done the setup.
+If yes, the next step is [downloading the kit](beginner/SETUP.md#1-copy-the-folder-to-your-computer), or paste the link to this page into Claude and it walks you through it.
 
 ## Pick your level
 

@@ -1,5 +1,7 @@
 # Automate your job search: beginner version
 
+> **Pasted this link into Claude?** You're in the right place. The guide Claude follows is [`start-here.md`](https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md). Claude reads it, tells you in a few sentences what the kit does, and asks one question: are you on a paid Claude plan? Nothing is set up, searched, filled or sent until you've done the setup.
+
 This is the job search setup I use every week, cleaned up so you can use it too.
 
 Claude finds roles that actually fit you, fills in the applications in your browser, keeps your tracker up to date from your inbox and drafts your thank-you emails. You read everything first, and you're the one who presses submit and send.
