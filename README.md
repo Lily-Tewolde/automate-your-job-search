@@ -1,6 +1,10 @@
 # Automate your job search with Claude
 
-> **Pasted this link into Claude?** You're in the right place, and it means you want to get started. The guide Claude follows is [`start-here.md`](https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md). It's short, and Claude opens it before replying, because this page is only the overview. You'll get two or three sentences on what the kit does and one question: "Are you on a paid Claude plan?" That's the only thing to answer for now, so there's no list of options to pick from. Nothing is set up, searched, filled or sent until you've done the setup.
+> **Pasted this link into Claude?** You're in the right place. Nothing is set up yet. Here's how it starts:
+>
+> 1. Claude says in two or three sentences what the kit does, and that nothing is set up yet.
+> 2. Claude asks you one question and stops there: **Are you on a paid Claude plan?** The kit needs one (Pro or higher). There's nothing else to choose at this point, so you won't get a list of options.
+> 3. You answer, and Claude opens [`start-here.md`](https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md) and takes you through the rest.
 
 This is the job search setup I use every week, cleaned up so you can use it too.
 
