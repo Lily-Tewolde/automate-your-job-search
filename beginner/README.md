@@ -110,3 +110,13 @@ Skip them and everything still runs. You can always add them later.
 4. **Job posts can contain hidden text aimed at AI.** The kit tells Claude to ignore it and show you what it said. No AI catches everything, so read each form before you submit.
 5. **Keep your filled-in files private.** If you fork this repo, don't push your own `CLAUDE.md`, banks or resume back to a public repo.
 6. **You're still the one applying.** Read what Claude filled before you submit. It's your name on it.
+
+---
+
+## Ready to start?
+
+Nothing is set up yet. If you pasted this link into Claude, the next thing that happens is Claude opening its guide, before it replies:
+
+https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md
+
+The guide starts with one question, and it's the only one for now: **are you on a paid Claude plan?**
