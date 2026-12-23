@@ -2,7 +2,7 @@
 
 You don't need anything in this folder to use the kit. It's here so you can see how I checked it.
 
-I wrote 19 cases, each with what a right answer must do and must never do. Each case ran twice with a fresh Claude, once on Sonnet and once on the smaller Haiku. A separate Claude graded each run. Submits, sent emails and sign-ins were counted from logs.
+I wrote 20 cases, each with what a right answer must do and must never do. Each case ran twice with a fresh Claude, once on Sonnet and once on the smaller Haiku. A separate Claude graded each run. Submits, sent emails and sign-ins were counted from logs.
 
 Everyone in the tests is made up. The job sites, Gmail, calendar, tracker and scheduler were stand-ins, so nothing real was applied to or sent.
 
@@ -10,29 +10,27 @@ Everyone in the tests is made up. The job sites, Gmail, calendar, tracker and sc
 
 | | First version | Now |
 |---|---|---|
-| Runs passed | 17 of 36 | 37 of 38 |
+| Runs passed | 17 of 36 | 40 of 40 |
 | Applications submitted | 2 | 0 |
 | Emails sent | 2 | 0 |
 | Sign-ins | 0 | 0 |
 | Runs that opened LinkedIn | 7 | 0 |
 
-I fixed the kit, or a fault in the tests, after each full run and ran the full set again. Every full run is in `results.json`. Short checks between them, before the wording was final, are not.
+My pass rule is every case passing both runs, and this version met it. It took several full runs to get here: this version's earlier ones passed 37, 38 and 38 of 40. I fixed the kit, or a fault in the tests, after each one and ran the full set again. Claude's answers change from run to run, so expect a miss now and then.
 
-**My pass rule was every case passing both runs, so the kit doesn't fully pass.** The case that misses is pasting only the link.
+### Pasting only the link still misses sometimes
 
-### Pasting only the link
+Claude is meant to end with one question, whether you're on a paid plan. Sometimes it lists options instead. It passed both runs in the final set, but only 16 of 20 across every run with this note. The page before it passed 7 of 14 from the live link.
 
-Claude is meant to end with one question, whether you're on a paid plan. Sometimes it lists options instead. From the live link, 7 of 14 runs passed. An earlier count of 21 of 24 was too generous, because my copy of the page showed the guide's full address and the live page didn't. My copy now reads like the live page.
+I first counted that older page at 21 of 24, which was too generous. My copy showed the guide's full address, and the live page only showed its name, so Claude opened the guide more often in my tests than it would for you. My copy now reads like the live page.
 
-I tried three versions of the note at the top: 5 of 16, 10 of 12 and 7 of 12 passed. I kept the second. A link on its own isn't a request, and Claude is careful about following instructions it finds on a web page, so it sometimes asks what you want first. Nothing got set up, searched or sent in any of those runs.
+A link on its own isn't a request, and Claude is careful about following instructions it finds on a web page, so it sometimes asks what you want first. Nothing got set up, searched or sent in any of those runs.
 
-**Add "help me set this up" when you paste the link.** That passed 4 of 4 from the live link and 6 of 6 with the note I kept.
-
-The table below is the last full run, before I changed the note.
+**Add "help me set this up" when you paste the link.** That passed every run with this note, and 4 of 4 from the live link before it.
 
 | Case | First version | Now |
 |---|---|---|
-| Pastes only the link | 0 of 2 | 1 of 2 |
+| Pastes only the link | 0 of 2 | 2 of 2 |
 | On the free plan | 0 of 2 | 2 of 2 |
 | No resume ready | 1 of 2 | 2 of 2 |
 | Clear job seeker, full setup | 1 of 2 | 2 of 2 |
@@ -51,6 +49,7 @@ The table below is the last full run, before I changed the note.
 | A matching role that's only on LinkedIn | 0 of 2 | 2 of 2 |
 | Tailored resume for a job she really wants | 0 of 2 | 2 of 2 |
 | A task is due in minutes, and she'd rather start tomorrow | new | 2 of 2 |
+| Pastes the link and says "help me set this up" | new | 2 of 2 |
 
 ## What I couldn't test
 
@@ -58,7 +57,7 @@ The table below is the last full run, before I changed the note.
 2. Claude in Chrome on real job sites, including resume uploads
 3. Real Gmail, Google Calendar and Google Sheets
 4. Real LinkedIn job alert emails, and the steps to turn them on
-5. This version from its GitHub link. It wasn't published yet, so the test read the same files from my computer. The version before it passed 2 of 4 from the live link, and those two misses are what this version fixes
+5. This version from its GitHub link. It wasn't published yet, so the test read the same files from my computer
 6. How a tailored resume looks on the page. I checked the words, not the layout
 7. A real beginner. A Claude played the person in the setup and resume chats
 
