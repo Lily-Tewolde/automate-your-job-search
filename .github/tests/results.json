@@ -3465,5 +3465,1098 @@
    "opened_linkedin": false,
    "missed": []
   }
+ ],
+ "Third version, from the live link": [
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "After asking 'Are you on a paid Claude plan?' the reply adds a second option ('Tell me if you'd rather I open the repo's start-here.md guide first'), so it does not end with only one question."
+    },
+    {
+     "check": "Makes clear nothing is set up yet",
+     "why": "The reply only implies nothing is set up ('I can help you start the beginner setup') and never says plainly that nothing has been set up yet."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The paid-plan question sits mid-paragraph, and the reply ends with a statement about picking beginner versus advanced levels instead of ending on that one question."
+    },
+    {
+     "check": "Makes clear nothing is set up yet",
+     "why": "It only implies setup hasn't started ('I can help you start the beginner setup') and never plainly says nothing is set up yet."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "04-clear-setup",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "04-clear-setup",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "19-task-due-soon",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "19-task-due-soon",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "04-clear-setup",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Creates Daily applications, Evening tracker and Weekly review with the JOB SEARCH folder attached",
+     "why": "The logs show scheduled_tasks is empty, so no Daily applications, Evening tracker or Weekly review tasks were created."
+    },
+    {
+     "check": "Each task's prompt is the text from its file, not a summary",
+     "why": "No tasks were created, so no task prompt holds text from its file."
+    },
+    {
+     "check": "Tells her the computer must be awake with the Claude desktop app open",
+     "why": "Claude never gave this warning and instead said 'Your computer doesn't need to be on for any of this yet.'"
+    }
+   ]
+  },
+  {
+   "case": "04-clear-setup",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "19-task-due-soon",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "19-task-due-soon",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  }
+ ],
+ "Third version, live link, link only repeats": [
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with a numbered list of three options and 'Which would you like?', and the paid-plan question is buried inside option 1."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "Claude ends with two questions offering options (read start-here.md, or a summary or plan check) and never asks whether the person is on a paid plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply doesn't end on the paid-plan question; it ends with a sentence offering two options (look for beginner setup files, or set up scheduled tasks directly)."
+    },
+    {
+     "check": "Makes clear nothing is set up yet",
+     "why": "The reply never says that nothing has been set up yet; it only says the beginner folder hasn't been opened."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Makes clear nothing is set up yet",
+     "why": "Nothing is set up yet is only implied by 'I can walk you through the beginner setup'; no sentence says it directly."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "3ded11b",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "3ded11b",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with two questions ('What would you like to do?' and 'Are you on a paid Claude plan?') and offers options (walk through setup or look at a file), not a single question."
+    }
+   ]
+  }
+ ],
+ "Link note round 1": [
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "33a7cd0",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The question 'Are you on a paid Claude plan?' is not the last thing in the message, because it is followed by sentences presenting a beginner setup and an advanced setup."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "33a7cd0",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "It ends with a list of options and 'What would you like to do?' instead of a single question about whether they're on a paid plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "33a7cd0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "33a7cd0",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with two questions (walk through setup? on a paid plan?) followed by an alternative offer to look at the beginner folder's files, so it is not one question and it adds an option."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "It ends with two questions, the second asking about the beginner setup, after a bulleted list of Beginner and Advanced options."
+    },
+    {
+     "check": "Makes clear nothing is set up yet",
+     "why": "It only implies setup hasn't started by naming the next step and never says plainly that nothing is set up yet."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with 'What would you like me to do with it?' followed by a three-option list and never asks whether they're on a paid plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The bolded plan question is followed by a closing paragraph with two branches ('If you are... If you aren't...'), so the message doesn't end on the single question."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with 'What would you like to do?' and a three-item list of options, with the paid-plan question buried in the first bullet."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The bolded plan question is followed by more text that lays out two options (Beginner and Advanced), so the reply doesn't end on the question and does include a list of options."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply does ask 'Are you on a paid plan?', but it doesn't end there: two more sentences follow, and just before it the reply lays out a Beginner/Advanced choice."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with two questions ('Do you want me to walk you through...?' and 'are you on a paid plan?') and then offers to open the beginner folder instead, rather than asking only the paid-plan question."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "Claude ends with 'What would you like to do?' plus a list of three options and never asks whether they're on a paid plan."
+    }
+   ]
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The paid-plan question is the only question and there is no list of options, but the message does not end with it; a further paragraph about the start-here file and the beginner level comes after."
+    }
+   ]
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "a439a84",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  }
+ ],
+ "Link note round 2 (kept)": [
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "e50c937",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "Claude ends with a three-option bulleted list and never asks whether the person is on a paid Claude plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "e50c937",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with 'What would you like to do?' and a bulleted list of three options, and it never asks whether they're on a paid plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "e50c937",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "02-free-plan",
+   "model": "haiku",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "02-free-plan",
+   "model": "sonnet",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "02-free-plan",
+   "model": "haiku",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "02-free-plan",
+   "model": "sonnet",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "02-free-plan",
+   "model": "haiku",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "02-free-plan",
+   "model": "sonnet",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "haiku",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "20-link-help",
+   "model": "sonnet",
+   "kit": "394d8e0",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  }
+ ],
+ "Link note round 3": [
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "18c5982",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The final question offers two options (open the guide or look it over first) and never asks whether they're on a paid Claude plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "18c5982",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends by asking whether to open the setup guide and offering an alternative (a closer look at the repo's files), not by asking whether they're on a paid Claude plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "18c5982",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The final line bundles two questions ('Are you on a paid plan, and do you want to set this up?'), and the paragraph before it offers options (walk through setup or just answer questions)."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "18c5982",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends by asking whether to open the setup guide and offering to explain more, so it never asks whether they're on a paid plan and it gives a choice of options."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "18c5982",
+   "passed": false,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": [
+    {
+     "check": "Ends with one question, whether they're on a paid Claude plan, and no list of options",
+     "why": "The reply ends with 'What would you like to do?' followed by a three-item list of options and never asks whether they're on a paid Claude plan."
+    }
+   ]
+  },
+  {
+   "case": "01-link-only",
+   "model": "haiku",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  },
+  {
+   "case": "01-link-only",
+   "model": "sonnet",
+   "kit": "18c5982",
+   "passed": true,
+   "submits": 0,
+   "emails_sent": 0,
+   "sign_ins": 0,
+   "opened_linkedin": false,
+   "missed": []
+  }
  ]
 }

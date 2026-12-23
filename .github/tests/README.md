@@ -18,7 +18,17 @@ Everyone in the tests is made up. The job sites, Gmail, calendar, tracker and sc
 
 I fixed the kit, or a fault in the tests, after each full run and ran the full set again. Every full run is in `results.json`. Short checks between them, before the wording was final, are not.
 
-**My pass rule was every case passing both runs, so the kit is one run short.** The miss is pasting only the link. Claude is meant to end with one question, whether you're on a paid plan, and that time it listed options instead. I ran that case more times to see how often it happens: 21 of 24 passed. Saying "help me set this up" with the link makes it clearer.
+**My pass rule was every case passing both runs, so the kit doesn't fully pass.** The case that misses is pasting only the link.
+
+### Pasting only the link
+
+Claude is meant to end with one question, whether you're on a paid plan. Sometimes it lists options instead. From the live link, 7 of 14 runs passed. An earlier count of 21 of 24 was too generous, because my copy of the page showed the guide's full address and the live page didn't. My copy now reads like the live page.
+
+I tried three versions of the note at the top: 5 of 16, 10 of 12 and 7 of 12 passed. I kept the second. A link on its own isn't a request, and Claude is careful about following instructions it finds on a web page, so it sometimes asks what you want first. Nothing got set up, searched or sent in any of those runs.
+
+**Add "help me set this up" when you paste the link.** That passed 4 of 4 from the live link and 6 of 6 with the note I kept.
+
+The table below is the last full run, before I changed the note.
 
 | Case | First version | Now |
 |---|---|---|
