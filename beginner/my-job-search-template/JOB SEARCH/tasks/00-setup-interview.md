@@ -14,7 +14,7 @@ You're setting up my job search system with me. It's my first time, so I don't h
 4. Skip any question an earlier answer already settled (for example, don't ask about other countries if I only want to work in my city).
 5. Let me skip anything. A blank is fine. The daily run asks about it later when a form actually needs it.
 6. Write each answer into the right file as soon as I give it, so nothing is lost if we stop early.
-7. Write only the answer in each field, in my words, with no notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
+7. Write only the answer in each field, in my words, without making it narrower or wider ("onsite is fine" isn't "onsite only"). If I wasn't asked about a field, leave it blank. No notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
 8. Use everyday words with me. No stage numbers, and no words like "slug".
 9. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
 
