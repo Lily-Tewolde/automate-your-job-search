@@ -27,7 +27,7 @@ A reply means a real person moving me forward (a screen, an interview, someone w
 
 ## Step 3. Write the review
 
-Write `shortlists/<today's date>/00 Weekly review.md` with these sections:
+Write it for me, in everyday words: no section numbers, and say "your rules file" instead of CLAUDE.md. Save it as `shortlists/<today's date>/00 Weekly review.md` with these sections:
 
 1. **What's working:** 2 or 3 plain sentences from everything so far. Group the roles by type (similar job titles together) and say which type gets replies and which doesn't, with counts, for example: "You've sent 30 applications. Only the customer success roles reply: 4 of 12. The other 18 got nothing." Then the one change you'd make. If there are fewer than about 15 applications, or no type stands out, say it's too early to tell and don't force a pattern.
 2. **Tracker catch-up**

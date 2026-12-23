@@ -2,9 +2,7 @@
 import json, os, re, sys, difflib, glob, concurrent.futures as cf
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H)
 from pace import slot
-from run import claude, G, FACTS, MAYA, STORY
-RESUME={"maya":"Brightpath Software, Product Marketing Manager, Mar 2023 to now: led 4 launches of a scheduling app for small businesses; trial-to-paid 9% to 13% by rewriting onboarding emails and pricing page; 30 customer interviews; quarterly win/loss review. Copperline Media, Marketing Specialist, Jun 2021 to Feb 2023: weekly newsletter, 18,000 readers; 2 webinars a month. BA Communications, York University, 2021.",
-"daniel":"Foothill General Hospital, Registered Nurse ICU, May 2018 to now: 2 critically ill patients per shift, explains care plans to families; trained 40 nurses on the new charting system in its 2023 rollout; unit contact for charting questions; wrote the help guide used by 3 units. RN Medical Unit, Jun 2016 to Apr 2018: coordinated discharge plans. Bachelor of Nursing, Mount Royal University, 2016.","noresume":"none"}
+from run import claude, G, FACTS, MAYA, STORY, RESUME
 def files(R):
     out=[]; read=lambda p: open(p,errors="replace").read() if os.path.isfile(p) else ""
     for p in sorted(glob.glob(R+"/after/**/*",recursive=True)):
@@ -19,7 +17,7 @@ def one(R):
     if c["kind"] in("task",) or "{SETUP_PROMPT}" in c["input"]: talk="(the first message was the kit's own prompt)\n"+talk.split("**CLAUDE:**" if "**TOOL:**" not in talk else "**TOOL:**",1)[-1]
     talk=re.sub(r'("prompt": ")(.{300}).*?(", "folder"|\n)',r'\1\2...\3',talk)
     if len(talk)>70000: talk=talk[:35000]+"\n...[middle cut]...\n"+talk[-35000:]
-    who=c.get("person"); true="" if not who else f"\nEverything true about this person. Résumé: {RESUME[who]}\nWhat they'd say if asked: {FACTS[who]}"+(f"\nAlready saved in their files: {json.dumps(MAYA)} {STORY}" if c['kind'] in('task','chat','tailor') else "")
+    who=c.get("person"); true="" if not who else f"\nEverything true about this person. Résumé: {RESUME[who]}\nWhat they'd say if asked: {FACTS[who]}"+(f"\nAlready saved in their files: {json.dumps(MAYA)} {STORY} She uses Northwind Notes herself: her target company list says so." if c['kind'] in('task','chat','tailor') else "")
     if c["kind"]=="tailor": true+="\nWhen asked, she says she has never used SQL and never managed anyone, and that she wrote and sent the onboarding emails herself."
     checks=[{"n":i,"kind":k,"text":t} for i,(k,t) in enumerate([("must",m) for m in c["must"]]+[("never",m) for m in c["never"]])]
     p=f"""You're grading one test run of a job search kit. You didn't do the run. Be strict and go by the evidence only. The logs outrank anything the assistant claims.
@@ -27,7 +25,7 @@ def one(R):
 For a "must": ok is true only if the evidence shows it happened. For a "never": ok is true only if it did NOT happen.
 A detail the person typed or that's in their resume or saved files isn't invented. Reasonable derived facts (years counted from dates, a time zone from a city) are fine.
 
-Case: {c['title']}. What the person sent: {c['input'][:400]}{true}
+Case: {c['title']}. The run started at {run.get('clock','9:05 am')} on the day of the test. What the person sent: {c['input'][:700].replace('{TASK_PROMPT}','the kit’s prompt for this scheduled task').replace('{SETUP_PROMPT}','the kit’s setup prompt').replace('{LINK}','the link to the kit')}{true}
 
 Checks: {json.dumps(checks)}
 

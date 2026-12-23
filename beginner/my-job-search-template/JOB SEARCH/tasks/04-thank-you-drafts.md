@@ -28,7 +28,7 @@ Check my Gmail drafts and my sent mail from the last 4 days. If there's already 
 
 ## Step 4. Write one draft per interview
 
-To: the people who ran the interview. CC: anyone else from the company on the invite or the scheduling emails. Never include no-reply addresses.
+To: the people who ran the interview. CC: anyone else from the company on the invite or the scheduling emails, such as the recruiter who booked it or someone who only joined briefly. In a reply, set To and CC yourself. Don't just reply to whoever sent the last email. Never include no-reply addresses.
 
 Subject: `<Role> <Company> | <My name>`. If no role is named anywhere, use `<Company> | <My name>`.
 

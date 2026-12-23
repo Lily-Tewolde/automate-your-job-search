@@ -29,7 +29,7 @@ Read my tracker (Google Sheets, spreadsheet ID and tab in CLAUDE.md section 2) a
 ## Step 3. Search
 
 1. **Company boards first.** For each company in target-companies.md, open its jobs list (the links are in that file) in a tab and look for roles matching my titles. Use the original publish date, not the updated date.
-2. **LinkedIn job alerts, from my email.** In Gmail, find the job alert emails LinkedIn sent since the last run (3 days back if there's no last run). For each role that fits, find the same role on the company's own careers site with a web search or its job board, and use that page. Never open a linkedin.com link. If you can't find the role anywhere else, list it under "Only on LinkedIn" in `00 Today.md` so I can look. If there are no alert emails, or Gmail isn't connected, say so in one line.
+2. **LinkedIn job alerts, from my email.** In Gmail, find the job alert emails LinkedIn sent since the last run (3 days back if there's no last run). For each role that fits, find the same role on the company's own careers site with a web search (company name, role and "careers"), or by trying its name on Ashby, Greenhouse and Lever. Use that page. Never open a linkedin.com link. If you can't find the role anywhere else, list it under "Only on LinkedIn" in `00 Today.md` so I can look. If there are no alert emails, or Gmail isn't connected, say so in one line.
 3. **Extra boards.** Check any extra boards listed in CLAUDE.md section 3.
 4. **Grow my list.** Add 5 to 10 companies you found today to target-companies.md if they use Ashby, Greenhouse or Lever and look like a fit. Never delete a row.
 
@@ -73,11 +73,11 @@ Leave the tracker alone. The evening run adds a row once I've submitted and the 
 
 For the top 3 roles you filled, check the posting and the company's own site for the hiring manager or recruiter. If someone is named, use their name. If not, write who I should look for (for example "Head of Marketing at Northwind"). Don't look on LinkedIn.
 
-Write `shortlists/<today's date>/00 Connection notes.md` with one entry per role: the person or who to look for, why them, and a note under 200 characters, like: "Hi <First name>, hope you're doing well! I just applied for the <Role> role and I'm really excited about it. I'd love to connect." I'll send these myself after I apply.
+Write `shortlists/<today's date>/00 Connection notes.md` with one entry per role: the person or who to look for, why them, and a note under 200 characters, like: "Hi <First name>, hope you're doing well! I just applied for the <Role> role and I'm really excited about it. I'd love to connect." Match the tone in CLAUDE.md section 6. Start the file with this line: "Send these after you've submitted the application."
 
 ## Step 8. Notify me
 
-Send me one notification. First line: "<N> filled and waiting for you: <X> ready to submit, <Y> need a look first." Then a short numbered list of each role and what it needs from me, the number of "Needs you" questions, and the folder path. If nothing qualified, just say that in one line.
+Send me one notification. First line: "<N> filled and waiting for you: <X> ready to submit, <Y> need a look first." Then a short numbered list of each role and what it needs from me, the number of "Needs you" questions, and where to look (like `shortlists/2026-12-01`, not the full path). Use everyday words: no section numbers, and say "your rules file" instead of CLAUDE.md. If nothing qualified, just say that in one line.
 
 ## Step 9. Log it
 

@@ -30,6 +30,8 @@ In a few plain lines, say which must-haves my resume already shows, which it sho
 
 For each missing or weak must-have, ask if I've done it, up to 3 short questions at once. If I say yes, ask for one real example. If I say no or I'm not sure, leave it off the resume. Don't hint at it with softer words, and don't tell me to stretch.
 
+If something I say doesn't match my resume, like a different company or number, show me both and ask which is right. Until I've clearly answered, keep what the resume says.
+
 ## Step 4. Change the resume
 
 1. Put the bullets that match this job first in each role. Cut the weakest ones if you need the room.

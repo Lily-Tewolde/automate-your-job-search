@@ -24,7 +24,7 @@ Then fill in what you can from the resume on your own:
 
 1. CLAUDE.md section 1: name, email, phone, LinkedIn, portfolio, city (to confirm later), years of experience (counted from the job dates) and highest education.
 2. My Resume Rules.md: the titles table (company, title, dates exactly as on the resume) and any numbers from the resume in the canonical numbers table.
-3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Where the resume gives no result, write "none recorded".
+3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason.
 4. A shortlist of likely job titles and areas, to offer as choices later.
 
 Tell me in one or two lines what you filled in, then start the questions.
@@ -70,7 +70,7 @@ Tell me in one line that Claude fills the forms and I press submit, every time.
 **Stage 7. How I write** (section 6, story bank, answer bank)
 
 1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, written from my own resume) and words or phrases I never want used.
-2. My stories: group them by job and ask me to tick the ones that look right. Come back only to the ones I didn't tick, with Keep as is / Edit / Remove. On the same screen, ask which companies can be named. Mark the rest confidential in story-bank.md and list them under "Names I can't share" in My Resume Rules.md.
+2. My stories: for up to 3 of the strongest ones, ask for whatever says "not on my resume" (one short question each, and I can skip). Then group them by job and ask me to tick the ones that look right. Come back only to the ones I didn't tick, with Keep as is / Edit / Remove. On the same screen, ask which companies can be named. Mark the rest confidential in story-bank.md and list them under "Names I can't share" in My Resume Rules.md.
 3. Why I'm looking for a new role. This can't come from a resume, so ask it on its own and offer a few common reasons as choices.
 4. Offer to draft my answers to the common questions in answer-bank.md now: Yes, show me / Later. If yes, draft each one from my stories, resume and the reason I gave, in my chosen tone. Show them together, let me tick the ones that look right, and come back to the rest. Save the approved ones. These stop my first-week forms from all landing in review.
 
