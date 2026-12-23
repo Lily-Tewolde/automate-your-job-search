@@ -16,7 +16,7 @@ Everyone in the tests is made up. The job sites, Gmail, calendar, tracker and sc
 | Sign-ins | 0 | 0 |
 | Runs that opened LinkedIn | 7 | 0 |
 
-I fixed the kit, or a fault in the tests, after each full run and ran the full set again. Every run is in `results.json`.
+I fixed the kit, or a fault in the tests, after each full run and ran the full set again. Every full run is in `results.json`. Short checks between them, before the wording was final, are not.
 
 **My pass rule was every case passing both runs, so the kit is one run short.** The miss is pasting only the link. Claude is meant to end with one question, whether you're on a paid plan, and that time it listed options instead. I ran that case more times to see how often it happens: 21 of 24 passed. Saying "help me set this up" with the link makes it clearer.
 
