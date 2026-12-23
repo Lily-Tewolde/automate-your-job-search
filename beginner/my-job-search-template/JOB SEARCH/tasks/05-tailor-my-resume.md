@@ -46,11 +46,13 @@ If something I say doesn't match my resume, like a different company or number, 
 
 Compare every line with my resume, my files and my answers. If you can't point to where a line came from, take it out.
 
+Then check the order before you save. For each role, list its bullets from top to bottom with the must-have each one shows, or "none". If a "none" sits above a bullet that shows a must-have, swap them and list them again.
+
 ## Step 6. Save it and show me
 
 1. Save the new resume as `resumes/by-company/<Company>/<My name> - <Company> (<Role>)`, as a Word file and a PDF. Never change or replace my standard resume. If you can't make one of those files, say which, and give me the full text to paste.
 2. Save the job post's text next to it.
-3. Show me a short list: what moved, what was reworded (old and new), what was cut and which gaps are still there.
+3. Show me a short list: what moved (with the must-have each top bullet shows), what was reworded (old and new), what was cut and which gaps are still there.
 4. Ask me to read it. I decide whether it's the one I use. When I say yes, tell me which file to upload to the application. Don't submit or send anything.
 5. Add anything new and true I told you to `story-bank.md`.
 6. Add one entry to the bottom of `session-log.md`.
