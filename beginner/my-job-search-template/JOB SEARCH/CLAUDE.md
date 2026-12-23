@@ -93,6 +93,6 @@ These are fixed. Don't remove them. They apply to scheduled runs and to chats, e
 
 ## 8. Changes I've approved from weekly reviews
 
-Claude adds a dated line here when I approve a change from a Monday review. These win over anything older above.
+Claude adds a dated line here when I approve a change from a Monday review. These win over anything older above, except section 7.
 
 - 

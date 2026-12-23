@@ -39,7 +39,7 @@ Body, exactly this:
 ```
 Hi <First name>,
 
-Thank you for taking the time to meet with me this <morning or afternoon>. I really enjoyed our conversation and hearing more about <Company> and the team.
+Thank you for taking the time to meet with me <this morning, this afternoon or on Tuesday>. I really enjoyed our conversation and hearing more about <Company> and the team.
 
 I look forward to hearing from you.
 
@@ -47,7 +47,7 @@ Best,
 <My name>
 ```
 
-Use "morning" if the interview ends before noon, otherwise "afternoon". For two interviewers, "Hi <First> and <First>". For three or more, "Hi all". Find the person's real name in the invite or the emails before falling back to "<Company> team". No other lines, no details about what we discussed, no placeholders left in.
+Use "this morning" if the interview ended before noon today and "this afternoon" if it ended later today. If it was on an earlier day, write the day instead, like "on Tuesday". For two interviewers, "Hi <First> and <First>". For three or more, "Hi all". Find the person's real name in the invite or the emails before falling back to "<Company> team". No other lines, no details about what we discussed, no placeholders left in.
 
 ## Step 5. Notify me
 

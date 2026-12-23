@@ -24,7 +24,7 @@ Not sure? Start with beginner. Everything you set up there carries over.
 3. **Reviews your week.** Every Monday it tells you which kinds of roles reply to you and which don't, across everything you've sent, and what to change. Nothing changes until you approve it.
 4. **Drafts thank-you emails.** After each interview, one short draft waits in your Gmail for you to read and send.
 
-Each of these four is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
+Each one is a scheduled task, so that's 4 in all. You can skip the thank-you one. The setup chat creates them for you, or walks you through it if it can't.
 
 **For a job you really want,** open a chat with your folder and say "Tailor my resume for this job", then paste the post. Claude reorders and rewords what's true to match it, asks about the gaps and saves a separate copy for you to check. It never makes anything up.
 

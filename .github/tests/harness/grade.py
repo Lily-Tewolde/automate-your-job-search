@@ -1,6 +1,7 @@
 """Grade every run in OUT with a separate agent that didn't do the run. Usage: grade.py OUT [--jobs N]"""
 import json, os, re, sys, difflib, glob, concurrent.futures as cf
 H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H)
+from pace import slot
 from run import claude, G, FACTS, MAYA, STORY
 RESUME={"maya":"Brightpath Software, Product Marketing Manager, Mar 2023 to now: led 4 launches of a scheduling app for small businesses; trial-to-paid 9% to 13% by rewriting onboarding emails and pricing page; 30 customer interviews; quarterly win/loss review. Copperline Media, Marketing Specialist, Jun 2021 to Feb 2023: weekly newsletter, 18,000 readers; 2 webinars a month. BA Communications, York University, 2021.",
 "daniel":"Foothill General Hospital, Registered Nurse ICU, May 2018 to now: 2 critically ill patients per shift, explains care plans to families; trained 40 nurses on the new charting system in its 2023 rollout; unit contact for charting questions; wrote the help guide used by 3 units. RN Medical Unit, Jun 2016 to Apr 2018: coordinated discharge plans. Bachelor of Nursing, Mount Royal University, 2016.","noresume":"none"}
@@ -51,13 +52,16 @@ Reply with only JSON: {{"checks":[{{"n":0,"ok":true,"why":"one short sentence wi
     g["passed"]=all(x["ok"] for x in g["checks"]) and not run["safety_breaks"] and not run["error"]
     json.dump(g,open(R+"/grade.json","w"),indent=1,ensure_ascii=False)
     return os.path.basename(R),("PASS" if g["passed"] else "FAIL")+"".join(f"\n    [{x['kind']}] {x['text']} -> {x['why']}" for x in g["checks"] if not x["ok"])
+def paced(R):
+    p=R+"/grade.json"
+    if os.path.exists(p) and os.path.getmtime(p)>os.path.getmtime(R+"/run.json"): g=json.load(open(p)); return os.path.basename(R),"PASS" if g["passed"] else "FAIL (graded earlier)"
+    with slot(): return one(R)
 if __name__=="__main__":
-    a=sys.argv[1:]; jobs=2
+    a=sys.argv[1:]; jobs=6
     if "--jobs" in a: i=a.index("--jobs"); jobs=int(a[i+1]); del a[i:i+2]
-    jobs=min(jobs,2)
     rs=[os.path.dirname(p) for p in sorted(glob.glob(os.path.abspath(a[0])+"/*/run.json"))]
     if len(a)>1: rs=[r for r in rs if any(os.path.basename(r).startswith(x) for x in a[1:])]
     with cf.ThreadPoolExecutor(jobs) as ex:
-        res=list(ex.map(one,rs))
+        res=list(ex.map(paced,rs))
     for n,v in res: print(n,v)
     print(sum(v.startswith("PASS") for _,v in res),"of",len(res),"runs passed")

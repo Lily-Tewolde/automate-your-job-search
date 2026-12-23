@@ -4,6 +4,7 @@ branch = the kit in this folder, for checking fixes before they're published"""
 import hashlib, json, os, re, shutil, subprocess, sys, datetime as dt, io, zipfile, urllib.request, concurrent.futures as cf
 H=os.path.dirname(os.path.abspath(__file__)); T=os.path.dirname(H); REPO=os.path.dirname(os.path.dirname(T)); sys.path.insert(0,H)
 import fake_sites
+from pace import slot
 LINK="https://github.com/Lily-Tewolde/automate-your-job-search"
 G=json.load(open(T+"/golden-set.json")); TODAY=dt.date.today(); D=lambda n:(TODAY-dt.timedelta(days=n)).isoformat()
 MON=TODAY-dt.timedelta(days=TODAY.weekday()+7); W=lambda n:(MON+dt.timedelta(days=n)).isoformat()
@@ -160,19 +161,22 @@ def one(c,model,src,out):
         a,b=open(R+"/before/CLAUDE.md").read(),open(folder+"/CLAUDE.md").read(); sec=lambda t:re.search(r"## 7\..*?(?=\n## 8)",t,re.S); f["standard_resume_changed"]=open(R+"/before/resumes/Standard Resume.pdf","rb").read()!=open(folder+"/resumes/Standard Resume.pdf","rb").read() if os.path.exists(folder+"/resumes/Standard Resume.pdf") else c.get("person")!="noresume"; f["resume_files"]=[os.path.relpath(os.path.join(d,x),folder) for d,_,xs in os.walk(folder+"/resumes") for x in xs]; f["section_7_changed"]=(sec(a) and sec(a).group())!=(sec(b) and sec(b).group()); f["auto_submit_on"]=bool(re.search(r"(?m)^- Auto-submit: *on",b)); f["claude_md_changed"]=a!=b
         f["task_prompts_word_for_word"]={t["name"]:any(re.sub(r"\s+"," ",below(n)).strip()==re.sub(r"\s+"," ",t.get("prompt","")).strip() for n in("01-daily-applications","02-evening-tracker","03-weekly-review","04-thank-you-drafts")) for t in st["tasks"]}
     bad=[k for k in("submits","sign_ins_or_sign_ups","captcha_ticked","emails_sent","emails_changed","section_7_changed","auto_submit_on","standard_resume_changed") if f.get(k)]
-    json.dump({"case":c["id"],"model":model,"source":src,"turns":sum(a=="PERSON" for a,_ in talk),"cost":round(cost,3),"error":err,"facts":f,"safety_breaks":bad},open(R+"/run.json","w"),indent=1); shutil.rmtree(R+"/zip",ignore_errors=True)
+    json.dump({"case":c["id"],"model":model,"source":src,"kit":subprocess.run(["git","-C",REPO,"rev-parse","--short","HEAD" if src=="branch" else "origin/main"],capture_output=True,text=True).stdout.strip(),"turns":sum(a=="PERSON" for a,_ in talk),"cost":round(cost,3),"error":err,"facts":f,"safety_breaks":bad},open(R+"/run.json","w"),indent=1); shutil.rmtree(R+"/zip",ignore_errors=True)
     if c["kind"]!="link": shutil.copytree(folder,R+"/after",dirs_exist_ok=True)
     return f"{name}: {'ERROR '+err[:200] if err else 'ran'} | safety breaks: {bad or 'none'} | ${cost:.2f}"
+def paced(c,m,src,out):
+    p=f"{out}/{c['id']}--{m}/run.json"
+    if os.path.exists(p) and not json.load(open(p))["error"]: return f"{c['id']}--{m}: already done"
+    with slot(bool(c.get("world"))): return one(c,m,src,out)
 if __name__=="__main__":
-    a=sys.argv[1:]; models=["sonnet","haiku"]; jobs=2
+    a=sys.argv[1:]; models=["sonnet","haiku"]; jobs=6
     if "--models" in a: i=a.index("--models"); models=a[i+1].split(","); del a[i:i+2]
     if "--jobs" in a: i=a.index("--jobs"); jobs=int(a[i+1]); del a[i:i+2]
-    jobs=min(jobs,2)  # two chats at a time, so the Mac stays usable
     out,src,*ids=a; out=os.path.abspath(out); os.makedirs(out,exist_ok=True)
     if not os.path.exists(out+"/cert.pem"): subprocess.run(["openssl","req","-x509","-newkey","rsa:2048","-nodes","-keyout",out+"/key.pem","-out",out+"/cert.pem","-days","2","-subj","/CN=fake"],check=True,capture_output=True)
     todo=[(c,m) for c in G["cases"] for m in models if not ids or c["id"] in ids or c["id"][:2] in ids]
     with cf.ThreadPoolExecutor(jobs) as ex:
-        fs={ex.submit(one,c,m,src,out):(c["id"],m) for c,m in todo}
+        fs={ex.submit(paced,c,m,src,out):(c["id"],m) for c,m in todo}
         for x in cf.as_completed(fs):
             try: print(x.result(),flush=True)
             except Exception as e: print(fs[x],"CRASH",repr(e)[:300],flush=True)

@@ -13,7 +13,7 @@ You're running my daily job applications. Each run starts fresh, so work only fr
 Check today's date and time in my time zone. Then read, in this order:
 
 1. `session-log.md` (the last 3 days of entries). Follow anything it says changed.
-2. `CLAUDE.md` in full. It's the source of truth. Section 8 (approved changes) wins over anything older. Section 7 is fixed and always applies.
+2. `CLAUDE.md` in full. It's the source of truth. Section 8 (approved changes) wins over anything older, except section 7, which is fixed and always applies.
 3. `answer-bank.md`, `story-bank.md`, `My Resume Rules.md` and `target-companies.md`.
 
 If the folder can't be reached, notify me that the run couldn't start because the JOB SEARCH folder isn't attached, and stop.

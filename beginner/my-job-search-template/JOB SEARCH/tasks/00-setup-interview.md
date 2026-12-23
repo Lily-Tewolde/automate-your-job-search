@@ -49,7 +49,6 @@ For "later" or "not yet," add a "To do" line to session-log.md. If I said yes to
 1. On one screen: confirm the city from my resume is the one to put on forms (city only, never a street address), and which work setups I'm open to (Remote / Hybrid / Onsite / Open to relocating).
 2. Fill my time zone from the city without asking.
 3. Work authorization: whether I'm authorized without sponsorship, now and in the future, in each country my answers so far include.
-
 4. LinkedIn job alerts: LinkedIn doesn't allow AI tools on its site, so Claude reads its alert emails instead. Tell me how to turn them on myself: on LinkedIn, search Jobs for my title and city, switch on the job alert, and choose daily by email. Do the same for each title. Ask: Done / I'll do it later (add a to-do) / Skip.
 
 **Stage 5. Resume check** (only if I said yes in Stage 2)

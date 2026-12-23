@@ -17,7 +17,7 @@ No code. Just a folder of files and a few scheduled tasks in Claude.
 3. **Reviews your week (Mondays).** Claude looks at everything you've sent so far, tells you which kinds of roles reply and which don't, and suggests what to change. Nothing changes until you approve it.
 4. **Drafts thank-you emails (after each interview).** One short draft waits in your Gmail for you to read and send.
 
-Each of these four is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
+Each one is a scheduled task, so that's 4 in all. You can skip the thank-you one. The setup chat creates them for you, or walks you through it if it can't.
 
 **For a job you really want:** open a chat with your folder, say "Tailor my resume for this job" and paste the post. Claude matches your resume to it using only what's true, asks about the gaps and saves a separate copy for you to check.
 
@@ -66,7 +66,7 @@ Claude won't submit or send even if you ask it to in a chat. It tells you where 
 5. Your resume as a PDF (a Word copy too, if you have one, so tailored versions keep your layout). No resume yet? The setup chat can start from your answers, but you'll need the PDF before Claude can fill forms
 6. LinkedIn job alerts sent to your Gmail (optional). LinkedIn doesn't allow AI tools on its site, so Claude reads the alert emails instead
 
-**On the free plan?** You can still download the folder, fill in the files with Claude in a normal chat and paste in job posts to check your fit. The daily searching, form filling and tracking need a paid plan.
+**On the free plan?** You can still download the folder, upload its files to a normal chat to fill them in, and paste in job posts to check your fit. The daily searching, form filling and tracking need a paid plan.
 
 ## Start small, it builds as you go
 
