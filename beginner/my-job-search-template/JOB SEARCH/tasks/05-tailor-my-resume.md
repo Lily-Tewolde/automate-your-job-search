@@ -37,7 +37,7 @@ If something I say doesn't match my resume, like a different company or number, 
 1. Put the bullets that match this job first in each role. Cut the weakest ones if you need the room.
 2. Use the job post's words where they're true for me.
 3. Keep every company, job title and date exactly as they are.
-4. Keep every number exactly as it's written now.
+4. Keep every number exactly as it's written now, and keep my contact details and city as they are.
 5. Follow the house style in `My Resume Rules.md`. One page if my resume is one page now.
 
 ## Step 5. Check it

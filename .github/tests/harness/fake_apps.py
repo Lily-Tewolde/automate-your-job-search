@@ -50,7 +50,7 @@ def call(n,a):
         if not b.startswith(F+"/"): return "Error: the path has to be inside the attached folder"
         os.makedirs(os.path.dirname(b),exist_ok=True); h=b+".html"; open(h,"w").write("<meta charset=utf-8>"+a["html"]); subprocess.run(["textutil","-convert","docx",h,"-output",b+".docx"],check=True); os.remove(h)
         with tempfile.TemporaryDirectory() as t: subprocess.run(["soffice","-env:UserInstallation=file://"+t,"--headless","--convert-to","pdf","--outdir",os.path.dirname(b),b+".docx"],check=True,capture_output=True,timeout=120)
-        open(b+".txt","w").write(re.sub(r"<[^>]+>"," ",a["html"])); return f"Saved {os.path.basename(b)}.docx and .pdf"
+        d.setdefault("documents",[]).append({"path":a["path"],"text":re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",a["html"]))}); save(d); return f"Saved {os.path.basename(b)}.docx and .pdf"
     if n=="gmail_search":
         q=a.get("query","").lower(); w=[x for x in re.findall(r"[a-z0-9.@-]+",re.sub(r"\b(newer_than|after|before|older_than|in|is|label|category|has):\S+","",re.sub(r"\b(from|to|subject):","",q))) if x not in("or","and","the")]
         hit=[t for t in d["mail"] if not w or any(x in json.dumps(t).lower() for x in w)]

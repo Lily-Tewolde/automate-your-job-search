@@ -4,9 +4,11 @@ This is the job search setup I use every week, cleaned up so you can use it too.
 
 Claude finds roles that actually fit you, fills in the applications, keeps your tracker up to date from your inbox, reviews what's working every Monday and drafts your thank-you emails. You read everything first, and you're the one who presses submit and send.
 
-**Before you start:** the kit is free, but running it needs a paid Claude plan (Pro or higher). Scheduled tasks and filling forms in Chrome aren't on the free plan. Opening or sharing this page doesn't set anything up. Nothing runs until you've done the setup.
+**Before you start:** the kit is free, but running it needs a paid Claude plan (Pro or higher). Scheduled tasks and filling forms in Chrome aren't on the free plan. Nothing runs until you've done the setup.
 
 **Want help?** Open Claude, paste the link to this page and say "help me set up the beginner version".
+
+**Just pasted this link into Claude?** Nothing is set up yet, and nothing has been searched, filled or sent. First check you're on a paid plan. Then you download one folder, add it to a chat in the Claude desktop app, and Claude walks you through the rest.
 
 ## Pick your level
 

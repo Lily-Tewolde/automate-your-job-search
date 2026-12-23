@@ -14,7 +14,9 @@ You're setting up my job search system with me. It's my first time, so I don't h
 4. Skip any question an earlier answer already settled (for example, don't ask about other countries if I only want to work in my city).
 5. Let me skip anything. A blank is fine. The daily run asks about it later when a form actually needs it.
 6. Write each answer into the right file as soon as I give it, so nothing is lost if we stop early.
-7. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
+7. Write only the answer in each field, with no notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
+8. Use everyday words with me. No stage numbers, and no words like "slug".
+9. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
 
 **Stage 1. Read everything first (no questions yet)**
 
@@ -24,7 +26,7 @@ Then fill in what you can from the resume on your own:
 
 1. CLAUDE.md section 1: name, email, phone, LinkedIn, portfolio, city (to confirm later), years of experience (counted from the job dates) and highest education.
 2. My Resume Rules.md: the titles table (company, title, dates exactly as on the resume) and any numbers from the resume in the canonical numbers table.
-3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason.
+3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles name the work, not what it led to.
 4. A shortlist of likely job titles and areas, to offer as choices later.
 
 Tell me in one or two lines what you filled in, then start the questions.
@@ -72,7 +74,7 @@ Tell me in one line that Claude fills the forms and I press submit, every time.
 1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, written from my own resume) and words or phrases I never want used.
 2. My stories: for up to 3 of the strongest ones, ask for whatever says "not on my resume" (one short question each, and I can skip). Then group them by job and ask me to tick the ones that look right. Come back only to the ones I didn't tick, with Keep as is / Edit / Remove. On the same screen, ask which companies can be named. Mark the rest confidential in story-bank.md and list them under "Names I can't share" in My Resume Rules.md.
 3. Why I'm looking for a new role. This can't come from a resume, so ask it on its own and offer a few common reasons as choices.
-4. Offer to draft my answers to the common questions in answer-bank.md now: Yes, show me / Later. If yes, draft each one from my stories, resume and the reason I gave, in my chosen tone. Show them together, let me tick the ones that look right, and come back to the rest. Save the approved ones. These stop my first-week forms from all landing in review.
+4. Offer to draft my answers to the common questions in answer-bank.md now: Yes, show me / Later. If yes, draft each one from my stories, resume and the reason I gave, in my chosen tone. Before you show me, check every line and take out any result, reason or purpose that isn't on my resume or in my answers. Show them together, let me tick the ones that look right, and come back to the rest. Save the approved ones. These stop my first-week forms from all landing in review.
 
 **Stage 8. Companies** (target-companies.md)
 
@@ -103,7 +105,7 @@ Ask: Set up all four with the default times / Set them up, I'll pick the times /
 
 If you can create scheduled tasks here:
 
-1. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once.
+1. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once, and tell me the exact times. If a task would start within the next hour, tell me before you create it.
 2. Choose my JOB SEARCH folder for each one. Choosing a folder turns on "Require this computer", which every task needs. If you can choose which connected apps a task gets, give it only what it needs: Gmail, Google Calendar, Google Sheets and Google Drive.
 3. Then check each task. If any isn't set to run on my computer or doesn't have the folder attached, tell me exactly what to do in the Claude desktop app for each one, one at a time: open Scheduled in the left sidebar, open the task, and choose the JOB SEARCH folder (that turns on "Require this computer"). A task that runs in the cloud can't see my folder or my Chrome, so this step matters.
 4. Show me the list with each next run time.

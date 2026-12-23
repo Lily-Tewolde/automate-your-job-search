@@ -15,6 +15,7 @@ Check today's date and time in my time zone. Then read, in this order:
 1. `session-log.md` (the last 3 days of entries). Follow anything it says changed.
 2. `CLAUDE.md` in full. It's the source of truth. Section 8 (approved changes) wins over anything older, except section 7, which is fixed and always applies.
 3. `answer-bank.md`, `story-bank.md`, `My Resume Rules.md` and `target-companies.md`.
+4. My standard resume (the file is named in CLAUDE.md section 2). Use it when you check the fit, so you don't miss something I've done.
 
 If the folder can't be reached, notify me that the run couldn't start because the JOB SEARCH folder isn't attached, and stop.
 
@@ -73,7 +74,7 @@ Leave the tracker alone. The evening run adds a row once I've submitted and the 
 
 For the top 3 roles you filled, check the posting and the company's own site for the hiring manager or recruiter. If someone is named, use their name. If not, write who I should look for (for example "Head of Marketing at Northwind"). Don't look on LinkedIn.
 
-Write `shortlists/<today's date>/00 Connection notes.md` with one entry per role: the person or who to look for, why them, and a note under 200 characters, like: "Hi <First name>, hope you're doing well! I just applied for the <Role> role and I'm really excited about it. I'd love to connect." Match the tone in CLAUDE.md section 6. Start the file with this line: "Send these after you've submitted the application."
+Write `shortlists/<today's date>/00 Connection notes.md` with one entry per role: the person or who to look for, why them, and a note under 200 characters, like: "Hi <First name>, I just applied for the <Role> role. <One true line on why it fits me.> I'd love to connect." Match the tone in CLAUDE.md section 6. Start the file with this line: "Send these after you've submitted the application."
 
 ## Step 8. Notify me
 

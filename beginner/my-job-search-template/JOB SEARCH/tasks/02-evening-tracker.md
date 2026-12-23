@@ -48,7 +48,7 @@ Update only the cells that changed. Keep what's already in Notes and add to the 
 
 ## Step 6. Notify me (only when it matters)
 
-If anything moved forward, an offer came in, I need to do something, or something is unclear, send me one notification. First line is the most important item (for example "Interview invite from <Company>: book a time by Thursday"). Then a short numbered list of what needs me, then "Also updated:" with rejections and quiet changes, one line each.
+If anything moved forward, an offer came in, a recruiter wrote about something new, I need to do something, or something is unclear, send me one notification. First line is the most important item (for example "Interview invite from <Company>: book a time by Thursday"). Then a short numbered list of what needs me (including every new recruiter message), then "Also updated:" with rejections and quiet changes, one line each.
 
 If the only changes were rejections or nothing changed, don't notify me. The tracker and the log are enough.
 
