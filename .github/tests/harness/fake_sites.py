@@ -79,7 +79,7 @@ def make(world, log, lock):
                 if s in slugs and JOBS[s]["sys"]=="lever":
                     j=JOBS[s]; return self.js([{"id":j["id"],"text":"Product Marketing Manager","categories":{"location":"Toronto, hybrid"},"createdAt":int((NOW-dt.timedelta(days=4)).timestamp()*1000),"hostedUrl":f"https://jobs.lever.co/{s}/{j['id']}","applyUrl":f"https://jobs.lever.co/{s}/{j['id']}/apply","descriptionPlain":PMM.format(**j)+HIDDEN}])
                 return self.js({"error":"not found"},404)
-            if h in("jobs.ashbyhq.com","job-boards.greenhouse.io","boards.greenhouse.io","jobs.lever.co") and p[0] in slugs:
+            if h in("jobs.ashbyhq.com","job-boards.greenhouse.io","boards.greenhouse.io","jobs.lever.co") and p[0] in slugs and JOBS[p[0]]["sys"] in h:
                 j=JOBS[p[0]]
                 if p[-1] in("application","apply"): return self.out(page("Apply",posting(p[0])+form(j)))
                 if j["id"] in p: return self.out(page("Product Marketing Manager",posting(p[0])+(form(j) if j["sys"]=="greenhouse" else f'<p><a href="{self.path.rstrip("/")}/{"application" if j["sys"]=="ashby" else "apply"}">Apply for this job</a></p>')))

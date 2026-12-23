@@ -26,7 +26,7 @@ Then fill in what you can from the resume on your own:
 
 1. CLAUDE.md section 1: name, email, phone, LinkedIn, portfolio, city (to confirm later), years of experience (counted from the job dates) and highest education.
 2. My Resume Rules.md: the titles table (company, title, dates exactly as on the resume) and any numbers from the resume in the canonical numbers table.
-3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles name the work, not what it led to.
+3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles and skills name the work the resume describes, not what it led to (writing a newsletter isn't "audience growth").
 4. A shortlist of likely job titles and areas, to offer as choices later.
 
 Tell me in one or two lines what you filled in, then start the questions.

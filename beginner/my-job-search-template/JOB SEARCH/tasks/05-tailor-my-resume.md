@@ -34,7 +34,7 @@ If something I say doesn't match my resume, like a different company or number, 
 
 ## Step 4. Change the resume
 
-1. Put the bullets that match this job first in each role. Cut the weakest ones if you need the room.
+1. In each role, every bullet that matches a must-have goes above every bullet that doesn't. Check the order again when you're done. Cut the weakest ones if you need the room.
 2. Use the job post's words where they're true for me.
 3. Keep every company, job title and date exactly as they are.
 4. Keep every number exactly as it's written now, and keep my contact details and city as they are.

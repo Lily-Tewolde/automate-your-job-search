@@ -8,7 +8,7 @@ Claude finds roles that actually fit you, fills in the applications, keeps your 
 
 **Want help?** Open Claude, paste the link to this page and say "help me set up the beginner version".
 
-**Just pasted this link into Claude?** Nothing is set up yet, and nothing has been searched, filled or sent. First check you're on a paid plan. Then you download one folder, add it to a chat in the Claude desktop app, and Claude walks you through the rest.
+**Just pasted this link into Claude?** Nothing is set up yet, and nothing has been searched, filled or sent. There's one question to answer first: are you on a paid Claude plan? If yes, the next step is [downloading the kit](beginner/SETUP.md#1-copy-the-folder-to-your-computer). Everything else comes after that, one step at a time.
 
 ## Pick your level
 
