@@ -42,6 +42,8 @@ Skip postings older than the limit in CLAUDE.md section 3.
 
 Check each role against CLAUDE.md sections 3, 4 and 5: titles, industries, company size, location and work authorization, and the fit bar (including the changing-fields rule, if I've filled that in). Drop anything that doesn't pass, with one line on why.
 
+Count years from the job dates on my resume, and only the jobs that match what they ask for. My total years of experience isn't my years in one field. When you write about years, say both, for example: "They ask for 4 to 6 years in product marketing. You have about 3 and a half, plus 2 in general marketing."
+
 Rank the rest best fit first and keep the top ones, up to the number in CLAUDE.md section 2.
 
 ## Step 5. Fill

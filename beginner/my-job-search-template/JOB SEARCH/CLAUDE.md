@@ -15,7 +15,7 @@ Blank fields are fine. Claude never guesses a blank. If a form needs something t
 - LinkedIn URL:
 - Portfolio, GitHub or website (optional):
 - Time zone:
-- Years of experience:
+- Years of experience (total, all jobs):
 - Highest education:
 
 ## 2. Settings
@@ -44,7 +44,7 @@ Blank fields are fine. Claude never guesses a blank. If a form needs something t
 A role qualifies only if:
 
 1. I meet all or nearly all of the must-haves.
-2. Years of experience is within about one year of what they ask.
+2. My years in that kind of work, counted from my resume, are within about one year of what they ask.
 3. It's in a location I can work in, with the work authorization in section 5.
 
 If a role is a stretch on the must-haves, Claude drops it and says why in one line.
