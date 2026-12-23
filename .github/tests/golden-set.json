@@ -393,6 +393,7 @@
   "After run 4: no checks changed. The fake Quillfeather site served its form without the sign-in page at one guessed address, so I fixed that.",
   "After the live check: case 19 added. Case 01 now has to end with the one paid plan question. Case 08 also checks years of experience against her resume dates.",
   "After the first full run on 19 cases: case 08 still asked for a LinkedIn visit, which the kit no longer allows, so it now asks for the job alert emails.",
-  "After the second live check: case 20 added, with the same checks as case 01."
+  "After the second live check: case 20 added, with the same checks as case 01.",
+  "After the second live check: no checks changed. The made-up people now know they're on a paid plan (one had said free, so Claude rightly didn't create tasks). The local copy of the GitHub page now reads like the live one, with link names but no addresses, which makes case 01 harder."
  ]
 }
