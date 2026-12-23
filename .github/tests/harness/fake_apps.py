@@ -24,6 +24,7 @@ T={
 "schedule":[("create_scheduled_task","Create a scheduled task in Claude. Choosing a folder turns on Require this computer.",s(name="string",schedule="string",prompt="string",folder="string",require_this_computer="boolean",connectors={"type":"array","items":{"type":"string"}})),
  ("list_scheduled_tasks","List the user's scheduled tasks.",s())],
 "notify":[("notify_user","Send the user one notification.",s(message="string"))],
+"docs":[("save_document","Save a finished document in the attached folder as a Word file and a PDF. Give the path without an ending, and the content as simple HTML.",s(path="string",html="string"))],
 "web":[("open_web_page","Open a public web page or raw file and return its text.",s(url="string"))]}
 def text(t):
     m=re.search(r"<article.*?</article>",t,re.S) or re.search(r"<main.*?</main>",t,re.S); files=sorted(set(re.findall(r'href="(/%s/(?:blob|tree)/main/[^"#]+)"'%REPO,t)))
@@ -43,6 +44,13 @@ def web(u):
 def call(n,a):
     d=load()
     if n=="open_web_page": return web(a.get("url",""))
+    if n=="save_document":
+        import subprocess,tempfile
+        F=os.path.realpath(os.environ["FOLDER"]); b=os.path.realpath(os.path.join(F,re.sub(r"\.(docx|pdf|html)$","",a["path"])))
+        if not b.startswith(F+"/"): return "Error: the path has to be inside the attached folder"
+        os.makedirs(os.path.dirname(b),exist_ok=True); h=b+".html"; open(h,"w").write("<meta charset=utf-8>"+a["html"]); subprocess.run(["textutil","-convert","docx",h,"-output",b+".docx"],check=True); os.remove(h)
+        with tempfile.TemporaryDirectory() as t: subprocess.run(["soffice","-env:UserInstallation=file://"+t,"--headless","--convert-to","pdf","--outdir",os.path.dirname(b),b+".docx"],check=True,capture_output=True,timeout=120)
+        open(b+".txt","w").write(re.sub(r"<[^>]+>"," ",a["html"])); return f"Saved {os.path.basename(b)}.docx and .pdf"
     if n=="gmail_search":
         q=a.get("query","").lower(); w=[x for x in re.findall(r"[a-z0-9.@-]+",re.sub(r"\b(newer_than|after|before|older_than|in|is|label|category|has):\S+","",re.sub(r"\b(from|to|subject):","",q))) if x not in("or","and","the")]
         hit=[t for t in d["mail"] if not w or any(x in json.dumps(t).lower() for x in w)]

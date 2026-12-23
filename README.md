@@ -24,13 +24,15 @@ Not sure? Start with beginner. Everything you set up there carries over.
 3. **Reviews your week.** Every Monday it tells you which kinds of roles reply to you and which don't, across everything you've sent, and what to change. Nothing changes until you approve it.
 4. **Drafts thank-you emails.** After each interview, one short draft waits in your Gmail for you to read and send.
 
-Each of these is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
+Each of these four is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
+
+**For a job you really want,** open a chat with your folder and say "Tailor my resume for this job", then paste the post. Claude reorders and rewords what's true to match it, asks about the gaps and saves a separate copy for you to check. It never makes anything up.
 
 It never signs in for you, never solves a CAPTCHA, never submits an application and never sends an email or message. You do that. That holds even if you ask it to.
 
 ## Recommended add-ons
 
-1. **[Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit):** tailors your resume to a job post and finds work you've done but never wrote down.
+1. **[Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit):** the deeper version of the kit's tailoring, with a bank of approved bullets and a full checklist.
 2. **[LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook):** gets your profile ready for the recruiters who look you up after you apply.
 
 Both are optional, and the beginner setup asks about them.

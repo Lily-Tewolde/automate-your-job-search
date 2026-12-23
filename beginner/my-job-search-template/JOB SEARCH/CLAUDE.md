@@ -2,6 +2,8 @@
 
 Claude reads this file at the start of every scheduled run. It's the single source of truth for who I am, what I want and how I want things done. If something here changes, the next run follows the new version.
 
+If I ask in a chat to change my resume for a job, follow `tasks/05-tailor-my-resume.md`.
+
 Blank fields are fine. Claude never guesses a blank. If a form needs something that's blank here, Claude leaves that form for me and adds the question to the "Needs you" list.
 
 ## 1. About me

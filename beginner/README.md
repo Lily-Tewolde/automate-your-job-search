@@ -17,7 +17,9 @@ No code. Just a folder of files and a few scheduled tasks in Claude.
 3. **Reviews your week (Mondays).** Claude looks at everything you've sent so far, tells you which kinds of roles reply and which don't, and suggests what to change. Nothing changes until you approve it.
 4. **Drafts thank-you emails (after each interview).** One short draft waits in your Gmail for you to read and send.
 
-Each of these is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
+Each of these four is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
+
+**For a job you really want:** open a chat with your folder, say "Tailor my resume for this job" and paste the post. Claude matches your resume to it using only what's true, asks about the gaps and saves a separate copy for you to check.
 
 ## How it works
 
@@ -29,12 +31,12 @@ JOB SEARCH/
 ├── answer-bank.md        answers you've already written for application questions
 ├── story-bank.md         your best work stories, in short form
 ├── target-companies.md   companies whose job boards Claude checks
-├── My Resume Rules.md    your resume facts and what can change (shared with the resume audit)
+├── My Resume Rules.md    your resume facts and what can change (used when Claude tailors your resume)
 ├── session-log.md        a running log, so each run knows what the last one did
 ├── tracker-template.csv  the columns for your Google Sheet tracker
 ├── resumes/              your resume PDF(s)
 ├── shortlists/           what Claude finds and fills each day
-└── tasks/                the prompts (00 is the setup chat, 01 to 04 are the scheduled tasks)
+└── tasks/                the prompts (00 is the setup chat, 01 to 04 are the scheduled tasks, 05 tailors your resume)
 ```
 
 Each scheduled task starts fresh and reads these files first. So here's the golden rule:
@@ -61,7 +63,7 @@ Claude won't submit or send even if you ask it to in a chat. It tells you where 
 2. The Claude desktop app on your computer, with your `JOB SEARCH` folder added
 3. Google Chrome with Claude in Chrome (the browser extension)
 4. Gmail, Google Calendar, Google Sheets and Google Drive connected to Claude
-5. Your resume as a PDF (plus a Word copy if you'll use the resume audit). No resume yet? The setup chat can start from your answers, but you'll need the PDF before Claude can fill forms
+5. Your resume as a PDF (a Word copy too, if you have one, so tailored versions keep your layout). No resume yet? The setup chat can start from your answers, but you'll need the PDF before Claude can fill forms
 6. LinkedIn job alerts sent to your Gmail (optional). LinkedIn doesn't allow AI tools on its site, so Claude reads the alert emails instead
 
 **On the free plan?** You can still download the folder, fill in the files with Claude in a normal chat and paste in job posts to check your fit. The daily searching, form filling and tracking need a paid plan.
@@ -89,7 +91,7 @@ Full steps are in [SETUP.md](SETUP.md). Plan for about 25 minutes.
 
 These are optional, but they make a real difference. Claude can only send what you give it, so a stronger resume and profile mean better results from every run.
 
-1. **Resume audit.** My [resume audit skill](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) checks your resume against a real job post you want, finds gaps, and tailors your resume to it. The setup chat can run the fit check for you on one sample post, which often turns up work you've done but never wrote down. After that, use it on your top roles each week for tailored versions. It shares the `My Resume Rules.md` file with this kit, and it needs a Word (.docx) copy of your resume to tailor.
+1. **Resume audit.** The kit can already tailor your resume to one job. My [resume audit guide](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) goes deeper: it builds a bank of approved bullets with you and runs a full checklist before anything goes out. It uses the same `My Resume Rules.md` file.
 2. **LinkedIn optimization.** Recruiters will look you up after you apply. My [LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook) walks you through your headline, About and experience so your profile matches what you're applying for.
 
 Skip them and everything still runs. You can always add them later.

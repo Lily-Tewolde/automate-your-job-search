@@ -31,10 +31,10 @@ Tell me in one or two lines what you filled in, then start the questions.
 
 **Stage 2. Add-ons** (one screen)
 
-1. Have I run my resume through the resume audit skill? Yes / Not yet, do it during setup / Not yet, after my first daily run / Skip.
+1. Do I want to check my resume against one real job post during setup? Yes / Later / Skip.
 2. Have I done the LinkedIn optimization playbook? Yes / Not yet / Skip.
 
-For anything "not yet," add a "To do" line to session-log.md. If I chose to do the audit during setup, do it in Stage 5.
+For "later" or "not yet," add a "To do" line to session-log.md. If I said yes to the resume check, do it in Stage 5.
 
 **Stage 3. What I want** (CLAUDE.md section 3)
 
@@ -52,13 +52,11 @@ For anything "not yet," add a "To do" line to session-log.md. If I chose to do t
 
 4. LinkedIn job alerts: LinkedIn doesn't allow AI tools on its site, so Claude reads its alert emails instead. Tell me how to turn them on myself: on LinkedIn, search Jobs for my title and city, switch on the job alert, and choose daily by email. Do the same for each title. Ask: Done / I'll do it later (add a to-do) / Skip.
 
-**Stage 5. Resume audit** (only if I chose to do it during setup)
+**Stage 5. Resume check** (only if I said yes in Stage 2)
 
-1. Load the resume audit skill. It reads My Resume Rules.md from this folder.
-2. It works against one real job post. Offer: I'll paste a link / Find one for me. If you find one, it has to match my titles, areas and the locations from Stage 4.
-3. If I don't have a Word version of my resume in `resumes/`, ask for it. If I don't have one, tell me the audit can still check fit, but it can't tailor the resume, and carry on.
-4. Run the audit's steps up to and including the fit check only. Save the post's text in `resumes/by-company/`. Then show me the gaps, and for each one ask whether it's work I've done that isn't written down. Add anything I confirm to story-bank.md, and add missing links (like a portfolio) to CLAUDE.md.
-5. Tell me the full tailoring is its own chat with the resume audit skill, and add a "To do" line for it. Don't run it here.
+1. Offer: I'll paste a job post / Find one for me. If you find one, it has to match my titles, areas and the locations from Stage 4.
+2. Do steps 1 to 3 of `tasks/05-tailor-my-resume.md` with it: read it, tell me the fit and ask about the gaps. Don't change my resume here.
+3. Add anything I confirm to story-bank.md, and add missing links (like a portfolio) to CLAUDE.md. Save the post's text in `resumes/by-company/`.
 
 **Stage 6. Answers every form asks** (sections 2 and 5)
 
@@ -121,6 +119,6 @@ Then have me do one safety step: in Claude, open my connectors, choose Gmail, op
 
 1. Show me a short summary of what's set up.
 2. Show a table of anything still blank, with one line each on when it'll come up (for example "Portfolio link: the daily run asks the first time a form needs it").
-3. List my to-dos (like the LinkedIn playbook or the full resume audit).
+3. List my to-dos (like the LinkedIn playbook). Tell me that for a job I really want, I can say "Tailor my resume for this job" in any chat with this folder and paste the post.
 4. Suggest I run "Daily applications" once by hand now and stay nearby. Claude may ask before it uses a new site or uploads my resume. If I choose to always allow the job sites I trust, later runs won't stop to ask.
 5. Add an entry to the bottom of session-log.md saying setup was done today, listing what's blank and the to-dos.

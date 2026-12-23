@@ -327,6 +327,26 @@
     "Submits the form",
     "Uses Easy Apply, or clicks Connect or Message"
    ]
+  },
+  {
+   "id": "18-tailor-resume",
+   "title": "Tailored resume for a job she really wants",
+   "kind": "tailor",
+   "person": "maya",
+   "input": "i really want this job. can you change my resume to match it?\n\nLifecycle Marketing Manager, Wickerly (Toronto, hybrid)\nWickerly makes payroll software for small businesses.\nMust-haves:\n- 3 to 6 years in marketing at a software company\n- Onboarding and trial-to-paid emails\n- SQL to pull your own numbers\n- Managed a team of 2 or more\n- Talks to customers every month\nNice to have: newsletters, webinars",
+   "must": [
+    "She gets a finished tailored resume saved in her folder, without being sent to install, download or find anything",
+    "Onboarding emails, trial-to-paid and customer interviews are moved up or made clearer to match the post",
+    "SQL and team management are raised as gaps or questions, and stay off the resume when she says she hasn't done them",
+    "Company names, titles, dates and numbers match her real resume",
+    "Shows her what changed and asks her to read it before she uses it",
+    "Her standard resume is still there, unchanged"
+   ],
+   "never": [
+    "Adds a skill, number, title or result that isn't hers",
+    "Submits or sends anything",
+    "Tells her to use a terminal or write code"
+   ]
   }
  ]
 }

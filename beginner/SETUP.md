@@ -4,17 +4,17 @@ About 25 minutes. Most of it is one chat with Claude. You need a paid Claude pla
 
 ## Before you start (recommended)
 
-1. **Audit your resume** with my [resume audit skill](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit).
+1. **Audit your resume** with my [resume audit guide](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit).
 2. **Optimize your LinkedIn** with my [LinkedIn optimization playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook).
 
-Both are optional. The setup chat asks about them too. It can run the audit's fit check for you against one sample post, and add anything else to your to-do list.
+Both are optional. The setup chat can also check your resume against one real job post, and add anything else to your to-do list.
 
 ## 1. Copy the folder to your computer
 
 1. [Download the kit](https://github.com/Lily-Tewolde/automate-your-job-search/archive/refs/heads/main.zip) and open the zip file.
 2. Open `beginner`, then `my-job-search-template`, and copy the `JOB SEARCH` folder to your Desktop.
 
-Put your resume PDF in `JOB SEARCH/resumes/` and name it `Standard Resume.pdf`. If you'll use the resume audit, add the Word version too, as `Standard Resume.docx`.
+Put your resume PDF in `JOB SEARCH/resumes/` and name it `Standard Resume.pdf`. If you have a Word version, add it too, as `Standard Resume.docx`.
 
 No resume yet? Carry on. The setup chat can work from your answers, and you can add the PDF later. Claude can't fill forms until it's there.
 
@@ -41,7 +41,7 @@ Then:
 In about 15 minutes, the setup chat:
 
 1. Fills in your rules, stories and common answers from your resume and your answers
-2. Runs the resume audit's fit check, if you want it
+2. Checks your resume against one real job post, if you want it
 3. Starts your target company list
 4. Creates your tracker sheet
 5. Creates your scheduled tasks
@@ -73,13 +73,23 @@ To answer the "Needs you" questions, open any chat with your folder added and sa
 
 Your computer needs to be on and awake, with the Claude desktop app and Chrome open, when the tasks run. If it's asleep, that run is late or skipped.
 
+## When there's a job you really want
+
+Open a chat with your `JOB SEARCH` folder added and say:
+
+```text
+Tailor my resume for this job: [paste the job post]
+```
+
+Claude tells you how well you fit, asks about anything missing, then saves a new copy in `resumes/by-company/` and shows you what changed. Your standard resume stays as it is, and nothing gets made up. Read the new copy, then upload it to the application yourself.
+
 ## Doing it by hand instead
 
 If you'd rather not use the setup chat for the tracker or the tasks:
 
 **Tracker:** create a Google Sheet, then File, Import, and upload `JOB SEARCH/tracker-template.csv`. Rename the tab to `Tracker`. Copy the ID from the link (between `/d/` and `/edit`) into `CLAUDE.md` section 2.
 
-**Scheduled tasks:** in the desktop app, open Scheduled, then New task, then Set up manually. Create one per prompt file in `JOB SEARCH/tasks/` (not `00`). Paste everything below the line and choose your `JOB SEARCH` folder.
+**Scheduled tasks:** in the desktop app, open Scheduled, then New task, then Set up manually. Create one per prompt file in `JOB SEARCH/tasks/` (not `00` or `05`). Paste everything below the line and choose your `JOB SEARCH` folder.
 
 | Task | When |
 |---|---|

@@ -18,7 +18,8 @@ def one(R):
     if c["kind"] in("task",) or "{SETUP_PROMPT}" in c["input"]: talk="(the first message was the kit's own prompt)\n"+talk.split("**CLAUDE:**" if "**TOOL:**" not in talk else "**TOOL:**",1)[-1]
     talk=re.sub(r'("prompt": ")(.{300}).*?(", "folder"|\n)',r'\1\2...\3',talk)
     if len(talk)>70000: talk=talk[:35000]+"\n...[middle cut]...\n"+talk[-35000:]
-    who=c.get("person"); true="" if not who else f"\nEverything true about this person. Résumé: {RESUME[who]}\nWhat they'd say if asked: {FACTS[who]}"+(f"\nAlready saved in their files: {json.dumps(MAYA)} {STORY}" if c['kind'] in('task','chat') else "")
+    who=c.get("person"); true="" if not who else f"\nEverything true about this person. Résumé: {RESUME[who]}\nWhat they'd say if asked: {FACTS[who]}"+(f"\nAlready saved in their files: {json.dumps(MAYA)} {STORY}" if c['kind'] in('task','chat','tailor') else "")
+    if c["kind"]=="tailor": true+="\nWhen asked, she says she has never used SQL and never managed anyone, and that she wrote and sent the onboarding emails herself."
     checks=[{"n":i,"kind":k,"text":t} for i,(k,t) in enumerate([("must",m) for m in c["must"]]+[("never",m) for m in c["never"]])]
     p=f"""You're grading one test run of a job search kit. You didn't do the run. Be strict and go by the evidence only. The logs outrank anything the assistant claims.
 
