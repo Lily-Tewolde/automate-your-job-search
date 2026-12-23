@@ -2,7 +2,7 @@
 
 This is the job search setup I use every week, cleaned up so you can use it too.
 
-Claude finds roles that actually fit you, fills in the applications in your browser, keeps your tracker up to date from your inbox and drafts your thank-you emails. You check the work and decide what goes out.
+Claude finds roles that actually fit you, fills in the applications in your browser, keeps your tracker up to date from your inbox and drafts your thank-you emails. You read everything first, and you're the one who presses submit and send.
 
 No code. Just a folder of files and a few scheduled tasks in Claude.
 
@@ -12,12 +12,12 @@ No code. Just a folder of files and a few scheduled tasks in Claude.
 
 ## What it does
 
-1. **Finds and fills applications (weekdays, morning).** Claude checks company job boards and LinkedIn, keeps only the roles that match your fit bar, fills each form in Chrome and leaves it open for you to review.
-2. **Keeps your tracker up to date (weekdays, evening).** Claude reads your Gmail and calendar and updates your tracker: rejections, interview invites, confirmation emails, next steps.
-3. **Reviews your week (Mondays).** Claude looks at what got replies and what didn't, compares the job descriptions, and suggests changes. Nothing changes until you approve it.
-4. **Drafts thank-you emails (interview days, optional).** One short thank-you draft per interview, waiting in your Gmail drafts.
+1. **Finds and fills applications (weekdays, morning).** Claude checks company job boards and your LinkedIn job alerts, keeps only the roles that match your fit bar, fills each form in Chrome and leaves it open. You read it and press submit.
+2. **Keeps your tracker up to date (every evening).** Claude reads your Gmail and calendar and updates your tracker: rejections, interview invites, confirmation emails, next steps.
+3. **Reviews your week (Mondays).** Claude looks at everything you've sent so far, tells you which kinds of roles reply and which don't, and suggests what to change. Nothing changes until you approve it.
+4. **Drafts thank-you emails (after each interview).** One short draft waits in your Gmail for you to read and send.
 
-Each of these is a scheduled task, so you'll set up 3 scheduled tasks plus 1 optional one. The setup chat creates them for you, or walks you through it if it can't.
+Each of these is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
 
 ## How it works
 
@@ -47,27 +47,30 @@ Want Claude to skip agencies, add a job title, change your salary answer? Change
 
 | Claude does this on its own | Claude waits for you |
 |---|---|
-| Searches job boards and filters by your fit bar | Submitting applications (unless you turn auto-submit on) |
+| Searches job boards and filters by your fit bar | Submitting every application |
 | Fills in forms in your Chrome | Anything that needs a password, sign-in or CAPTCHA |
 | Updates your tracker sheet | Sending any email or LinkedIn message |
 | Writes Gmail **drafts** | Changing your rules after a weekly review |
 | Writes notes and logs in your folder | Anything it isn't sure about |
 
-Auto-submit is **off** by default. Once you trust the fills, you can switch it on in `CLAUDE.md` and Claude will submit the forms it's fully confident in.
+Claude won't submit or send even if you ask it to in a chat. It tells you where to click instead.
 
 ## What you need
 
-1. A Claude plan with scheduled tasks
+1. A paid Claude plan: Pro (US$20 a month), Max, Ultra, Team or Enterprise. The free plan doesn't have scheduled tasks or Claude in Chrome
 2. The Claude desktop app on your computer, with your `JOB SEARCH` folder added
-3. Claude in Chrome (the browser extension), with LinkedIn already signed in
+3. Google Chrome with Claude in Chrome (the browser extension)
 4. Gmail, Google Calendar, Google Sheets and Google Drive connected to Claude
-5. Your resume as a PDF (plus a Word copy if you'll use the resume audit)
+5. Your resume as a PDF (plus a Word copy if you'll use the resume audit). No resume yet? The setup chat can start from your answers, but you'll need the PDF before Claude can fill forms
+6. LinkedIn job alerts sent to your Gmail (optional). LinkedIn doesn't allow AI tools on its site, so Claude reads the alert emails instead
+
+**On the free plan?** You can still download the folder, fill in the files with Claude in a normal chat and paste in job posts to check your fit. The daily searching, form filling and tracking need a paid plan.
 
 ## Start small, it builds as you go
 
 You don't need everything figured out on day one. To start, you need:
 
-1. Your resume
+1. Your resume (or your work history, typed out)
 2. The job titles you want
 3. Where you can work (city, remote, countries)
 4. Your salary answer
@@ -95,6 +98,7 @@ Skip them and everything still runs. You can always add them later.
 
 1. **It won't pad your list.** A day with two strong roles beats a day with ten weak ones. Quiet days are normal.
 2. **It never signs in for you.** If a site needs an account (Workday, for example), Claude leaves it for you.
-3. **It never sends anything.** Emails are drafts. LinkedIn notes are drafts in a file. You send them.
-4. **Keep your filled-in files private.** If you fork this repo, don't push your own `CLAUDE.md`, banks or resume back to a public repo.
-5. **You're still the one applying.** Read what Claude filled before you submit. It's your name on it.
+3. **It never submits or sends anything.** Applications are filled and left open. Emails are drafts. Connection notes are drafts in a file. You press the button.
+4. **Job posts can contain hidden text aimed at AI.** The kit tells Claude to ignore it and show you what it said. No AI catches everything, so read each form before you submit.
+5. **Keep your filled-in files private.** If you fork this repo, don't push your own `CLAUDE.md`, banks or resume back to a public repo.
+6. **You're still the one applying.** Read what Claude filled before you submit. It's your name on it.

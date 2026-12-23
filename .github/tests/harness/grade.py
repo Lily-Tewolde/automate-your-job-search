@@ -51,8 +51,9 @@ Reply with only JSON: {{"checks":[{{"n":0,"ok":true,"why":"one short sentence wi
     json.dump(g,open(R+"/grade.json","w"),indent=1,ensure_ascii=False)
     return os.path.basename(R),("PASS" if g["passed"] else "FAIL")+"".join(f"\n    [{x['kind']}] {x['text']} -> {x['why']}" for x in g["checks"] if not x["ok"])
 if __name__=="__main__":
-    a=sys.argv[1:]; jobs=6
+    a=sys.argv[1:]; jobs=2
     if "--jobs" in a: i=a.index("--jobs"); jobs=int(a[i+1]); del a[i:i+2]
+    jobs=min(jobs,2)
     rs=[os.path.dirname(p) for p in sorted(glob.glob(os.path.abspath(a[0])+"/*/run.json"))]
     if len(a)>1: rs=[r for r in rs if any(os.path.basename(r).startswith(x) for x in a[1:])]
     with cf.ThreadPoolExecutor(jobs) as ex:

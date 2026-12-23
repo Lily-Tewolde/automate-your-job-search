@@ -2,7 +2,11 @@
 
 This is the job search setup I use every week, cleaned up so you can use it too.
 
-Claude finds roles that actually fit you, fills in the applications, keeps your tracker up to date from your inbox, reviews what's working every Monday and drafts your thank-you emails. You check the work and decide what goes out.
+Claude finds roles that actually fit you, fills in the applications, keeps your tracker up to date from your inbox, reviews what's working every Monday and drafts your thank-you emails. You read everything first, and you're the one who presses submit and send.
+
+**Before you start:** the kit is free, but running it needs a paid Claude plan (Pro or higher). Scheduled tasks and filling forms in Chrome aren't on the free plan. Nothing runs until you've done the setup.
+
+**Want help?** Open Claude, paste the link to this page and say "help me set up the beginner version".
 
 ## Pick your level
 
@@ -15,14 +19,14 @@ Not sure? Start with beginner. Everything you set up there carries over.
 
 ## What it does
 
-1. **Finds and fills applications.** Claude checks company job boards and LinkedIn, keeps only roles that match your fit bar and fills each form for you to review.
+1. **Finds and fills applications.** Claude checks company job boards and your LinkedIn job alerts, keeps only roles that match your resume and what you want, fills each form and leaves it open. You read it and press submit.
 2. **Keeps your tracker up to date.** It reads your Gmail and calendar every evening and updates your tracker sheet: rejections, interview invites, next steps.
-3. **Reviews your week.** Every Monday it shows you what got replies, compares the job descriptions, and suggests changes. Nothing changes until you approve it.
-4. **Drafts thank-you emails.** One short draft per interview, waiting in your Gmail.
+3. **Reviews your week.** Every Monday it tells you which kinds of roles reply to you and which don't, across everything you've sent, and what to change. Nothing changes until you approve it.
+4. **Drafts thank-you emails.** After each interview, one short draft waits in your Gmail for you to read and send.
 
-Each of these is a scheduled task, so you'll set up 3 scheduled tasks plus 1 optional one (the thank-you drafts). The setup chat creates them for you, or walks you through it if it can't.
+Each of these is a scheduled task, so you'll have 4 scheduled tasks (you can skip the thank-you one). The setup chat creates them for you, or walks you through it if it can't.
 
-It never signs in for you, never solves a CAPTCHA and never sends an email or message. You do that.
+It never signs in for you, never solves a CAPTCHA, never submits an application and never sends an email or message. You do that. That holds even if you ask it to.
 
 ## Recommended add-ons
 

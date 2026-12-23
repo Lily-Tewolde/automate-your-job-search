@@ -5,7 +5,7 @@ Answers I've already written for application questions. Claude reuses these inst
 How it grows:
 
 1. When a form asks something new, Claude drafts an answer from my resume and story bank and marks it **NEW** in that day's packet.
-2. Once I've read it (or it went out on a submitted form), Claude adds it here under a dated heading.
+2. Once I've approved it in the weekly review or a chat, Claude adds it here under a dated heading.
 3. Next time a similar question comes up, Claude uses the banked answer and only adjusts names (company, role).
 
 Small changes like swapping the company name still count as banked. Anything with a new fact or a new claim counts as NEW.
