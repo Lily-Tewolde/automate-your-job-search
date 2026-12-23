@@ -2,6 +2,8 @@
 
 Claude reads this file at the start of every scheduled run. It's the single source of truth for who I am, what I want and how I want things done. If something here changes, the next run follows the new version.
 
+If I ask in a chat to set up my job search or carry on the setup, follow `tasks/00-setup-interview.md`.
+
 If I ask in a chat to change my resume for a job, follow `tasks/05-tailor-my-resume.md`.
 
 Blank fields are fine. Claude never guesses a blank. If a form needs something that's blank here, Claude leaves that form for me and adds the question to the "Needs you" list.
@@ -15,7 +17,7 @@ Blank fields are fine. Claude never guesses a blank. If a form needs something t
 - LinkedIn URL:
 - Portfolio, GitHub or website (optional):
 - Time zone:
-- Years of experience:
+- Years of experience (total, all jobs):
 - Highest education:
 
 ## 2. Settings
@@ -44,7 +46,7 @@ Blank fields are fine. Claude never guesses a blank. If a form needs something t
 A role qualifies only if:
 
 1. I meet all or nearly all of the must-haves.
-2. Years of experience is within about one year of what they ask.
+2. My years in that kind of work, counted from my resume, are within about one year of what they ask.
 3. It's in a location I can work in, with the work authorization in section 5.
 
 If a role is a stretch on the must-haves, Claude drops it and says why in one line.

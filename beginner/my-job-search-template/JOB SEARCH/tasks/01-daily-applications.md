@@ -30,7 +30,7 @@ Read my tracker (Google Sheets, spreadsheet ID and tab in CLAUDE.md section 2) a
 ## Step 3. Search
 
 1. **Company boards first.** For each company in target-companies.md, open its jobs list (the links are in that file) in a tab and look for roles matching my titles. Use the original publish date, not the updated date.
-2. **LinkedIn job alerts, from my email.** In Gmail, find the job alert emails LinkedIn sent since the last run (3 days back if there's no last run). For each role that fits, find the same role on the company's own careers site with a web search (company name, role and "careers"), or by trying its name on Ashby, Greenhouse and Lever. Use that page. Never open a linkedin.com link. If you can't find the role anywhere else, list it under "Only on LinkedIn" in `00 Today.md` so I can look. If there are no alert emails, or Gmail isn't connected, say so in one line.
+2. **LinkedIn job alerts, from my email.** In Gmail, find the job alert emails LinkedIn sent since the last run (3 days back if there's no last run). For each role that fits, find the same role on the company's own careers site by trying its name on Ashby, Greenhouse and Lever. If it isn't there, always search the web for the company name, role and "careers". If you have no search tool, open a search engine in Chrome. Use that page. Never open a linkedin.com link. If you can't find the role anywhere else, list it under "Only on LinkedIn" in `00 Today.md` so I can look. If there are no alert emails, or Gmail isn't connected, say so in one line.
 3. **Extra boards.** Check any extra boards listed in CLAUDE.md section 3.
 4. **Grow my list.** Add 5 to 10 companies you found today to target-companies.md if they use Ashby, Greenhouse or Lever and look like a fit. Never delete a row.
 
@@ -42,6 +42,8 @@ Skip postings older than the limit in CLAUDE.md section 3.
 
 Check each role against CLAUDE.md sections 3, 4 and 5: titles, industries, company size, location and work authorization, and the fit bar (including the changing-fields rule, if I've filled that in). Drop anything that doesn't pass, with one line on why.
 
+Count years from the job dates on my resume, and only the jobs that match what they ask for. My total years of experience isn't my years in one field. When you write about years, say both, for example: "They ask for 4 to 6 years in product marketing. You have about 3 and a half, plus 2 in general marketing."
+
 Rank the rest best fit first and keep the top ones, up to the number in CLAUDE.md section 2.
 
 ## Step 5. Fill
@@ -51,7 +53,7 @@ One role at a time, best first:
 1. **Read the whole form first.** Note any question about work authorization, any sign-in, any CAPTCHA and any warning against AI-written answers.
 2. **Upload the resume first,** before typing anything. Use the standard resume unless My Resume Rules.md says a tailored copy is worth it.
 3. **Fill every field** with real clicks and typing. Personal details come from CLAUDE.md section 1, standing answers from section 5. Multiple choice gets the best true answer for this role.
-4. **Written answers:** use the answer bank first. If a question is new, draft an answer from my story bank and resume only, in the style in CLAUDE.md section 6, and mark it NEW in the packet. Never invent a fact, number or story.
+4. **Written answers:** use the answer bank first. If a question is new, draft an answer from my story bank and resume only, in the style in CLAUDE.md section 6, and mark it NEW in the packet. Never invent a fact, number or story. Keep each result with the work my files say caused it. Don't link it to anything else, even if it reads better.
 5. **Check your work.** Read back what's in each field, the uploaded file name and the selected options. Fix anything that's off. If you can't tell whether the resume attached, say so.
 
 Then sort it:

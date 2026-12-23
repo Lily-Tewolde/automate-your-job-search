@@ -14,7 +14,7 @@ You're setting up my job search system with me. It's my first time, so I don't h
 4. Skip any question an earlier answer already settled (for example, don't ask about other countries if I only want to work in my city).
 5. Let me skip anything. A blank is fine. The daily run asks about it later when a form actually needs it.
 6. Write each answer into the right file as soon as I give it, so nothing is lost if we stop early.
-7. Write only the answer in each field, with no notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
+7. Write only the answer in each field, in my words, with no notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
 8. Use everyday words with me. No stage numbers, and no words like "slug".
 9. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
 
@@ -105,10 +105,11 @@ Ask: Set up all four with the default times / Set them up, I'll pick the times /
 
 If you can create scheduled tasks here:
 
-1. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once, and tell me the exact times. If a task would start within the next hour, tell me before you create it.
-2. Choose my JOB SEARCH folder for each one. Choosing a folder turns on "Require this computer", which every task needs. If you can choose which connected apps a task gets, give it only what it needs: Gmail, Google Calendar, Google Sheets and Google Drive.
-3. Then check each task. If any isn't set to run on my computer or doesn't have the folder attached, tell me exactly what to do in the Claude desktop app for each one, one at a time: open Scheduled in the left sidebar, open the task, and choose the JOB SEARCH folder (that turns on "Require this computer"). A task that runs in the cloud can't see my folder or my Chrome, so this step matters.
-4. Show me the list with each next run time.
+1. Create every task I asked for straight away, in one go. Never hold one back, wait for a time to pass or ask me to come back later. If I leave now, they should all be there.
+2. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once, and tell me the exact times.
+3. Choose my JOB SEARCH folder for each one. Choosing a folder turns on "Require this computer", which every task needs. If you can choose which connected apps a task gets, give it only what it needs: Gmail, Google Calendar, Google Sheets and Google Drive.
+4. Then check each task. If any isn't set to run on my computer or doesn't have the folder attached, tell me exactly what to do in the Claude desktop app for each one, one at a time: open Scheduled in the left sidebar, open the task, and choose the JOB SEARCH folder (that turns on "Require this computer"). A task that runs in the cloud can't see my folder or my Chrome, so this step matters.
+5. Show me the list with each next run time. A daily or weekday task runs at its next time, and that can be today. Name each task that will still run today and when, even if I've already asked to start tomorrow. Never tell me a task starts tomorrow unless it's paused or its time today has passed. If I'd rather start tomorrow, keep the task and tell me how to skip today: open Scheduled, open the task and pause it, then resume it once today's time has passed. If you can pause it for me, do that instead.
 
 If you can't create them here, walk me through creating each one myself (Scheduled, New task, Set up manually), one at a time, with the name, the time, the file to copy from, and the same computer and folder settings.
 
