@@ -16,6 +16,8 @@ Claude finds roles that actually fit you, fills in the applications, keeps your 
 
 If yes, the next step is [downloading the kit](beginner/SETUP.md#1-copy-the-folder-to-your-computer), or paste the link to this page into Claude and it walks you through it.
 
+**On the free plan?** The daily searching, form filling and tracking won't run. You can still download the folder, upload its files to a normal chat to fill them in, and paste in job posts to check your fit.
+
 ## What it does
 
 1. **Finds and fills applications.** Claude checks company job boards and your LinkedIn job alerts, keeps only roles that match your resume and what you want, fills each form and leaves it open. You read it and press submit.

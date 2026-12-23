@@ -29,6 +29,8 @@ Then fill in what you can from the resume on your own:
 3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles and skills name the work the resume describes, not what it led to (writing a newsletter isn't "audience growth").
 4. A shortlist of likely job titles and areas, to offer as choices later.
 
+If my email isn't on my resume, don't fill it in from my connected account. Ask which email I want on applications, and offer that one.
+
 Tell me in one or two lines what you filled in, then start the questions.
 
 **Stage 2. Add-ons** (one screen)
