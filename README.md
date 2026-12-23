@@ -40,14 +40,6 @@ The [beginner version](beginner/) is ready now: scheduled tasks in the Claude de
 
 Both are optional, and the beginner setup asks about them.
 
-Made by [Lily Tewolde](https://github.com/Lily-Tewolde). Free to share and adapt under [CC BY 4.0](LICENSE), just credit me.
-
 ---
 
-## Ready to start?
-
-Nothing is set up yet. If you pasted this link into Claude, the next thing that happens is Claude opening its guide, before it replies:
-
-https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md
-
-The guide starts with one question, and it's the only one for now: **are you on a paid Claude plan?**
+Made by [Lily Tewolde](https://github.com/Lily-Tewolde). Free to share and adapt under [CC BY 4.0](LICENSE), just credit me.
