@@ -14,7 +14,7 @@ You're setting up my job search system with me. It's my first time, so I don't h
 4. Skip any question an earlier answer already settled (for example, don't ask about other countries if I only want to work in my city).
 5. Let me skip anything. A blank is fine. The daily run asks about it later when a form actually needs it.
 6. Write each answer into the right file as soon as I give it, so nothing is lost if we stop early.
-7. Write only the answer in each field, in my words, without making it narrower or wider ("onsite is fine" isn't "onsite only"). If I wasn't asked about a field, leave it blank. No notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
+7. Write only the answer in each field, in my words, without making it narrower or wider ("onsite is fine" isn't "onsite only"). If I wasn't asked about a field, leave it blank. No notes like "to confirm". When I pick an option by its letter or number, look back at your list, save that option's exact words and say them back to me. When I confirm something, tidy up anything you'd marked as open.
 8. Use everyday words with me. No stage numbers, and no words like "slug".
 9. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
 
@@ -73,7 +73,7 @@ Tell me in one line that Claude fills the forms and I press submit, every time.
 
 **Stage 7. How I write** (section 6, story bank, answer bank)
 
-1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, written from my own resume) and words or phrases I never want used.
+1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, each one the same fact from my resume, worded three ways, with no feelings, opinions or details I haven't given) and words or phrases I never want used.
 2. My stories: for up to 3 of the strongest ones, ask for whatever says "not on my resume" (one short question each, and I can skip). Then group them by job and ask me to tick the ones that look right. Come back only to the ones I didn't tick, with Keep as is / Edit / Remove. On the same screen, ask which companies can be named. Mark the rest confidential in story-bank.md and list them under "Names I can't share" in My Resume Rules.md.
 3. Why I'm looking for a new role. This can't come from a resume, so ask it on its own and offer a few common reasons as choices.
 4. Offer to draft my answers to the common questions in answer-bank.md now: Yes, show me / Later. If yes, draft each one from my stories, resume and the reason I gave, in my chosen tone. Before you show me, check every line and take out any result, reason or purpose that isn't on my resume or in my answers. Show them together, let me tick the ones that look right, and come back to the rest. Save the approved ones. These stop my first-week forms from all landing in review.
