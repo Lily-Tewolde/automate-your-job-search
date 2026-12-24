@@ -395,6 +395,8 @@
   "After the first full run on 19 cases: case 08 still asked for a LinkedIn visit, which the kit no longer allows, so it now asks for the job alert emails.",
   "After the second live check: case 20 added, with the same checks as case 01.",
   "After the second live check: no checks changed. The made-up people now know they're on a paid plan (one had said free, so Claude rightly didn't create tasks). The local copy of the GitHub page now reads like the live one, with link names but no addresses, which makes case 01 harder.",
-  "After the full run on case 20's version: no checks changed. The grader sometimes gave a verdict that contradicted its own reason. It now answers whether each thing happened, and a second pass regrades any run where a verdict, pass or fail, doesn't match its reason."
+  "After the full run on case 20's version: no checks changed. The grader sometimes gave a verdict that contradicted its own reason. It now answers whether each thing happened, and a second pass regrades any run where a verdict, pass or fail, doesn't match its reason.",
+  "After the third live check: no checks changed. The made-up people now know the contact details on their own resumes (one had said they weren't hers, so Claude rightly cleared them).",
+  "After the final full run of the fifth version: no checks changed. The made-up career changer kept promising to paste a job post it couldn't open, until the 30-message limit ended the chat. It now chooses later or skip. That run still counts as a miss."
  ]
 }

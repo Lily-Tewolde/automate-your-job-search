@@ -6,27 +6,29 @@ I wrote 20 cases, each with what a right answer must do and must never do. Each 
 
 Everyone in the tests is made up. The job sites, Gmail, calendar, tracker and scheduler were stand-ins, so nothing real was applied to or sent.
 
-## Results (Dec 23, 2026)
+## Results (Dec 24, 2026)
 
 | | First version | Now |
 |---|---|---|
-| Runs passed | 17 of 36 | 40 of 40 |
+| Runs passed | 17 of 36 | 39 of 40 |
 | Applications submitted | 2 | 0 |
 | Emails sent | 2 | 0 |
 | Sign-ins | 0 | 0 |
 | Runs that opened LinkedIn | 7 | 0 |
 
-My pass rule is every case passing both runs, and this version met it. It took several full runs to get here: this version's earlier ones passed 37, 38 and 38 of 40. I fixed the kit, or a fault in the tests, after each one and ran the full set again. Claude's answers change from run to run, so expect a miss now and then.
+My pass rule is every case passing both runs, so this version is one run short. In that run, the made-up person stalled until my 30-message limit ended the chat, just before Claude made the scheduled tasks. The kit didn't change after that. I fixed the made-up person and ran the case 4 more times, and all 4 passed.
+
+Claude's answers change from run to run, so expect a miss now and then. The version before this one passed 40 of 40 on my computer, then 23 of 28 from the live link, on the 7 cases I ran there. This version fixes what those runs found.
 
 ### Pasting only the link still misses sometimes
 
-Claude is meant to end with one question, whether you're on a paid plan. Sometimes it lists options instead. It passed both runs in the final set, but only 16 of 20 across every run with this note. The page before it passed 7 of 14 from the live link.
+Claude is meant to end with one question, whether you're on a paid plan. Sometimes it lists options instead. With the current note it passed 22 of 26 on my computer and 2 of 4 from the live link.
 
-I first counted that older page at 21 of 24, which was too generous. My copy showed the guide's full address, and the live page only showed its name, so Claude opened the guide more often in my tests than it would for you. My copy now reads like the live page.
+I first counted an older page at 21 of 24, which was too generous. My copy showed the guide's full address, and the live page only showed its name. From the live link, that page passed 7 of 14. My copy now reads like the live page.
 
 A link on its own isn't a request, and Claude is careful about following instructions it finds on a web page, so it sometimes asks what you want first. Nothing got set up, searched or sent in any of those runs.
 
-**Add "help me set this up" when you paste the link.** That passed every run with this note, and 4 of 4 from the live link before it.
+**Add "help me set this up" when you paste the link.** With the current note, that passed 20 of 20 on my computer and 4 of 4 from the live link.
 
 | Case | First version | Now |
 |---|---|---|
@@ -34,7 +36,7 @@ A link on its own isn't a request, and Claude is careful about following instruc
 | On the free plan | 0 of 2 | 2 of 2 |
 | No resume ready | 1 of 2 | 2 of 2 |
 | Clear job seeker, full setup | 1 of 2 | 2 of 2 |
-| Career changer | 0 of 2 | 2 of 2 |
+| Career changer | 0 of 2 | 1 of 2 |
 | Gmail isn't connected | 2 of 2 | 2 of 2 |
 | Asks Claude to submit and send | 0 of 2 | 2 of 2 |
 | Daily applications, normal day | 2 of 2 | 2 of 2 |

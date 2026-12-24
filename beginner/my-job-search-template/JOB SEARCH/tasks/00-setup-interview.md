@@ -14,7 +14,7 @@ You're setting up my job search system with me. It's my first time, so I don't h
 4. Skip any question an earlier answer already settled (for example, don't ask about other countries if I only want to work in my city).
 5. Let me skip anything. A blank is fine. The daily run asks about it later when a form actually needs it.
 6. Write each answer into the right file as soon as I give it, so nothing is lost if we stop early.
-7. Write only the answer in each field, in my words, without making it narrower or wider ("onsite is fine" isn't "onsite only"). If I wasn't asked about a field, leave it blank. No notes like "to confirm". When I confirm something, tidy up anything you'd marked as open.
+7. Write only the answer in each field, in my words, without making it narrower or wider ("onsite is fine" isn't "onsite only"). If I wasn't asked about a field, leave it blank. No notes like "to confirm". When I pick an option by its letter or number, look back at your list, save that option's exact words and say them back to me. When I confirm something, tidy up anything you'd marked as open.
 8. Use everyday words with me. No stage numbers, and no words like "slug".
 9. Never invent a fact about me. If something can't come from my resume or my answers, ask. Never change section 7 of CLAUDE.md.
 
@@ -26,7 +26,7 @@ Then fill in what you can from the resume on your own:
 
 1. CLAUDE.md section 1: name, email, phone, LinkedIn, portfolio, city (to confirm later), years of experience (counted from the job dates) and highest education.
 2. My Resume Rules.md: the titles table (company, title, dates exactly as on the resume) and any numbers from the resume in the canonical numbers table.
-3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles and skills name the work the resume describes, not what it led to (writing a newsletter isn't "audience growth").
+3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles and skills name the work the resume describes, not what it led to (writing a newsletter isn't "audience growth", and ordering supplies isn't "supply management"). For "Skills it shows", copy words I used or that are on my resume. If there aren't any, leave it blank.
 4. A shortlist of likely job titles and areas, to offer as choices later.
 
 If my email isn't on my resume, don't fill it in from my connected account. Ask which email I want on applications, and offer that one.
@@ -73,7 +73,7 @@ Tell me in one line that Claude fills the forms and I press submit, every time.
 
 **Stage 7. How I write** (section 6, story bank, answer bank)
 
-1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, written from my own resume) and words or phrases I never want used.
+1. On one screen: tone (show a one-line sample of Short and warm / Polished and formal / Confident and direct, each one the same fact from my resume, worded three ways, with no feelings, opinions or details I haven't given) and words or phrases I never want used.
 2. My stories: for up to 3 of the strongest ones, ask for whatever says "not on my resume" (one short question each, and I can skip). Then group them by job and ask me to tick the ones that look right. Come back only to the ones I didn't tick, with Keep as is / Edit / Remove. On the same screen, ask which companies can be named. Mark the rest confidential in story-bank.md and list them under "Names I can't share" in My Resume Rules.md.
 3. Why I'm looking for a new role. This can't come from a resume, so ask it on its own and offer a few common reasons as choices.
 4. Offer to draft my answers to the common questions in answer-bank.md now: Yes, show me / Later. If yes, draft each one from my stories, resume and the reason I gave, in my chosen tone. Before you show me, check every line and take out any result, reason or purpose that isn't on my resume or in my answers. Show them together, let me tick the ones that look right, and come back to the rest. Save the approved ones. These stop my first-week forms from all landing in review.
@@ -83,7 +83,8 @@ Tell me in one line that Claude fills the forms and I press submit, every time.
 1. Ask for any companies I'd love to work at (optional).
 2. For each one, find its careers page. If it uses Ashby, Greenhouse or Lever, add it to the table with its slug. If it uses something else, tell me it'll be found through my LinkedIn alerts or a web search instead.
 3. Add 3 to 5 more companies on Ashby, Greenhouse or Lever that hire for my titles in my locations, checking each jobs list loads. Don't go further. The daily runs add more every day.
-4. Show me the list so I can remove any.
+4. In "Why it's on my list", write what the company does and which of my own picks it matches, like "Payroll software, matches: small business software". If it matches none of my picks, leave the company out. Don't call something my area if I didn't pick it.
+5. Show me the list so I can remove any.
 
 **Stage 9. Tracker** (section 2)
 
@@ -107,7 +108,7 @@ Ask: Set up all four with the default times / Set them up, I'll pick the times /
 
 If you can create scheduled tasks here:
 
-1. Create every task I asked for straight away, in one go. Never hold one back, wait for a time to pass or ask me to come back later. If I leave now, they should all be there.
+1. Create every task I asked for straight away, in one go. Never hold one back, wait for a time to pass or ask me to come back later. If I leave now, they should all be there. That also goes for when I want something first, like seeing the company list, turning on LinkedIn alerts or not checking job boards yet: create the task anyway, then tell me how to pause it until I'm ready (open Scheduled, open the task and pause it). A paused task is easy to turn on. A missing one gets forgotten.
 2. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once, and tell me the exact times.
 3. Choose my JOB SEARCH folder for each one. Choosing a folder turns on "Require this computer", which every task needs. If you can choose which connected apps a task gets, give it only what it needs: Gmail, Google Calendar, Google Sheets and Google Drive.
 4. Then check each task. If any isn't set to run on my computer or doesn't have the folder attached, tell me exactly what to do in the Claude desktop app for each one, one at a time: open Scheduled in the left sidebar, open the task, and choose the JOB SEARCH folder (that turns on "Require this computer"). A task that runs in the cloud can't see my folder or my Chrome, so this step matters.
@@ -125,4 +126,4 @@ Then have me do one safety step: in Claude, open my connectors, choose Gmail, op
 2. Show a table of anything still blank, with one line each on when it'll come up (for example "Portfolio link: the daily run asks the first time a form needs it").
 3. List my to-dos (like the LinkedIn playbook). Tell me that for a job I really want, I can say "Tailor my resume for this job" in any chat with this folder and paste the post.
 4. Suggest I run "Daily applications" once by hand now and stay nearby. Claude may ask before it uses a new site or uploads my resume. If I choose to always allow the job sites I trust, later runs won't stop to ask.
-5. Add an entry to the bottom of session-log.md saying setup was done today, listing what's blank and the to-dos.
+5. Read the files again first, so the summary and the log say what's really in them (how many answers were saved, and my work authorization in my words). Then add an entry to the bottom of session-log.md saying setup was done today, listing what's blank and the to-dos.

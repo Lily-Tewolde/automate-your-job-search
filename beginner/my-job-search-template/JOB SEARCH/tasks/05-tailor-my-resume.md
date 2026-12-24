@@ -36,7 +36,7 @@ If something I say doesn't match my resume, like a different company or number, 
 
 ## Step 4. Change the resume
 
-1. Go through the must-haves one by one and note which bullet shows each one, even partly (customer interviews show talking to customers, for example). In each role, those bullets go first, in the order the post lists them. Every other bullet goes below them. Check the order again when you're done. Cut the weakest ones if you need the room.
+1. Go through the must-haves one by one and note which bullet shows each one, even partly (customer interviews show talking to customers, for example). Skip general must-haves, like years of experience or having worked at a certain kind of company. The whole job shows those, so they don't count for any one bullet. In each role, those bullets go first, in the order the post lists them. Every other bullet goes below them. Check the order again when you're done. Cut the weakest ones if you need the room.
 2. Use the job post's words where they're true for me.
 3. Keep every company, job title and date exactly as they are.
 4. Keep every number exactly as it's written now, and keep my contact details and city as they are.
@@ -46,7 +46,9 @@ If something I say doesn't match my resume, like a different company or number, 
 
 Compare every line with my resume, my files and my answers. If you can't point to where a line came from, take it out.
 
-Then check the order before you save. For each role, list its bullets from top to bottom with the must-have each one shows, or "none". If a "none" sits above a bullet that shows a must-have, swap them and list them again.
+Then check the order before you save. For each role, list its bullets from top to bottom with the specific must-have each one shows, or "none" (years of experience and kind of company don't count). If a "none" sits above a bullet that shows a must-have, swap them and list them again.
+
+Last, compare it with my standard resume. If the order and wording are the same, it isn't tailored yet: go back to Step 4. If my resume really can't be matched any better without making something up, tell me that instead of saving a copy.
 
 ## Step 6. Save it and show me
 
