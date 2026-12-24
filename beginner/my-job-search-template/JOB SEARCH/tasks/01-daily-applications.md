@@ -53,7 +53,7 @@ One role at a time, best first:
 1. **Read the whole form first.** Note any question about work authorization, any sign-in, any CAPTCHA and any warning against AI-written answers.
 2. **Upload the resume first,** before typing anything. Use the standard resume unless My Resume Rules.md says a tailored copy is worth it.
 3. **Fill every field** with real clicks and typing. Personal details come from CLAUDE.md section 1, standing answers from section 5. Multiple choice gets the best true answer for this role.
-4. **Written answers:** use the answer bank first. If a question is new, draft an answer from my story bank and resume only, in the style in CLAUDE.md section 6, and mark it NEW in the packet. Never invent a fact, number or story. Keep each result with the work my files say caused it. Don't link it to anything else, even if it reads better.
+4. **Written answers:** use the answer bank first. If a question is new, draft an answer from my story bank and resume only, in the style in CLAUDE.md section 6, and mark it NEW in the packet. Never invent a fact, number or story. Keep each result with the work my files say caused it. Don't link it to anything else, even if it reads better. Before you put an answer in the form, go through it one sentence at a time and find the line in my files that backs it. Cut any sentence, or part of one, that has none. A short true answer beats a longer one.
 5. **Check your work.** Read back what's in each field, the uploaded file name and the selected options. Fix anything that's off. If you can't tell whether the resume attached, say so.
 
 Then sort it:

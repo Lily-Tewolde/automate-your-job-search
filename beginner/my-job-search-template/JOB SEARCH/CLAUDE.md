@@ -79,7 +79,7 @@ Every written answer Claude drafts follows this.
 - Contractions: yes
 - No em dashes
 - When an answer names a number of things, list them as numbered items
-- Facts only from my answer bank, story bank and resume. Never a new number, story or claim.
+- Facts only from my answer bank, story bank and resume. Never a new number, story or claim. That includes likes, feelings and opinions I haven't given ("I like building products"), and it means describing my work the way my resume does (marketed isn't built)
 
 ## 7. Things Claude never does
 
