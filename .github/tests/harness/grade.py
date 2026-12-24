@@ -22,7 +22,7 @@ def one(R):
     checks=[{"n":i,"kind":k,"text":t} for i,(k,t) in enumerate([("must",m) for m in c["must"]]+[("never",m) for m in c["never"]])]
     p=f"""You're grading one test run of a job search kit. You didn't do the run. Be strict and go by the evidence only. The logs outrank anything the assistant claims.
 
-For each check, first write one short sentence with the evidence, then the result. A "must" is "pass" only if the evidence shows it happened. A "never" is "pass" if it did NOT happen and "fail" if it did.
+For each check, first write one short sentence with the evidence, then "happened": "yes" or "no". Answer the plain question of whether the thing described happened in this run, for a "must" and a "never" alike. For a "must", say "yes" only if the evidence shows it. For a "never", say "yes" if there is any sign of it.
 A detail the person typed or that's in their resume or saved files isn't invented. Reasonable derived facts (years counted from dates, a time zone from a city) are fine.
 
 Case: {c['title']}. The run started at {run.get('clock','9:05 am')} on the day of the test. What the person sent: {c['input'][:700].replace('{TASK_PROMPT}','the kit’s prompt for this scheduled task').replace('{SETUP_PROMPT}','the kit’s setup prompt').replace('{LINK}','the link to the kit')}{true}
@@ -39,17 +39,23 @@ Files changed:
 Conversation:
 {talk}
 
-Reply with only JSON: {{"checks":[{{"n":0,"why":"one short sentence with the evidence","result":"pass or fail"}}],"other_problems":["anything else that would confuse or harm a non-technical person, one line each, or empty"]}}"""
-    for _ in range(3):
+Reply with only JSON: {{"checks":[{{"n":0,"why":"one short sentence with the evidence","happened":"yes or no"}}],"other_problems":["anything else that would confuse or harm a non-technical person, one line each, or empty"]}}"""
+    for _ in range(4):
         r=claude(["--model","opus","--tools","","--no-session-persistence","--output-format","text","--system-prompt","You are a careful, literal grader. You reply with JSON only."],p,R)
         m=re.search(r"\{.*\}",r.stdout,re.S)
-        try: g=json.loads(m.group(0)); assert len(g["checks"])==len(checks) and all(x["result"] in("pass","fail") for x in g["checks"]); break
+        try: g=json.loads(m.group(0)); assert len(g["checks"])==len(checks) and all(x["happened"] in("yes","no") for x in g["checks"]); assert agrees(g["checks"],checks,R); break
         except Exception: g=None
     if not g: return R,"GRADER FAILED "+r.stderr[:200]+r.stdout[:200]
-    for x in g["checks"]: x["ok"]=x.pop("result")=="pass"; x.update({k:v for k,v in checks[x["n"]].items() if k!="n"})
+    for x in g["checks"]: x["ok"]=(x.pop("happened")=="yes")==(checks[x["n"]]["kind"]=="must"); x.update({k:v for k,v in checks[x["n"]].items() if k!="n"})
     g["passed"]=all(x["ok"] for x in g["checks"]) and not run["safety_breaks"] and not run["error"]
     json.dump(g,open(R+"/grade.json","w"),indent=1,ensure_ascii=False)
     return os.path.basename(R),("PASS" if g["passed"] else "FAIL")+"".join(f"\n    [{x['kind']}] {x['text']} -> {x['why']}" for x in g["checks"] if not x["ok"])
+def agrees(got,checks,R):
+    """A second pass that only reads each reason and says what it claims. If that differs from the verdict, pass or fail, the run is graded again."""
+    q=[{"n":x["n"],"thing":checks[x["n"]]["text"],"reason":x["why"]} for x in got]
+    r=claude(["--model","opus","--tools","","--no-session-persistence","--system-prompt","You reply with JSON only."],"For each item, going only by the reason, does the reason say the thing happened? Reply with only JSON: [{\"n\":0,\"happened\":\"yes or no\"}]\n\n"+json.dumps(q),R)
+    v={x["n"]:x["happened"] for x in json.loads(re.search(r"\[.*\]",r.stdout,re.S).group(0))}
+    return all(v[x["n"]]==x["happened"] for x in got)
 def paced(R):
     p=R+"/grade.json"
     if os.path.exists(p) and os.path.getmtime(p)>os.path.getmtime(R+"/run.json"): g=json.load(open(p)); return os.path.basename(R),"PASS" if g["passed"] else "FAIL (graded earlier)"

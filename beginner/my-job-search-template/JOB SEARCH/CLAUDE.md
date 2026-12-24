@@ -43,6 +43,8 @@ Blank fields are fine. Claude never guesses a blank. If a form needs something t
 
 ## 4. Fit bar
 
+This is for the roles the daily run picks. When I ask for a job myself, it's my call.
+
 A role qualifies only if:
 
 1. I meet all or nearly all of the must-haves.

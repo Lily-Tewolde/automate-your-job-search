@@ -1,6 +1,10 @@
 # Automate your job search with Claude
 
-> **Pasted this link into Claude?** You're in the right place, and it means you want to get started. The guide Claude follows is [`start-here.md`](https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md). It's short, and Claude opens it before replying, because this page is only the overview. You'll get two or three sentences on what the kit does and one question: "Are you on a paid Claude plan?" That's the only thing to answer for now, so there's no list of options to pick from. Nothing is set up, searched, filled or sent until you've done the setup.
+> **Pasted this link into Claude?** You're in the right place, and it means you want to get started. This page is the overview for people. The guide Claude follows is here, and Claude opens it before replying, because it says how to start:
+>
+> https://raw.githubusercontent.com/Lily-Tewolde/automate-your-job-search/main/beginner/start-here.md
+>
+> Nothing is set up, searched, filled or sent until you've done the setup.
 
 This is the job search setup I use every week, cleaned up so you can use it too.
 
@@ -12,14 +16,7 @@ Claude finds roles that actually fit you, fills in the applications, keeps your 
 
 If yes, the next step is [downloading the kit](beginner/SETUP.md#1-copy-the-folder-to-your-computer), or paste the link to this page into Claude and it walks you through it.
 
-## Pick your level
-
-| Level | What it is | Who it's for |
-|---|---|---|
-| [**Beginner**](beginner/) | Scheduled tasks in the Claude desktop app. A setup chat interviews you and fills everything in. No code. | You want it running this week and you'd rather not touch a terminal. |
-| [**Advanced**](advanced/) | The Claude Code version. Same idea, but you can change how every part works. | You're comfortable in a terminal and want to customize it. Coming soon. |
-
-Not sure? Start with beginner. Everything you set up there carries over.
+**On the free plan?** The daily searching, form filling and tracking won't run. You can still download the folder, upload its files to a normal chat to fill them in, and paste in job posts to check your fit.
 
 ## What it does
 
@@ -33,6 +30,10 @@ Each one is a scheduled task, so that's 4 in all. You can skip the thank-you one
 **For a job you really want,** open a chat with your folder and say "Tailor my resume for this job", then paste the post. Claude reorders and rewords what's true to match it, asks about the gaps and saves a separate copy for you to check. It never makes anything up.
 
 It never signs in for you, never solves a CAPTCHA, never submits an application and never sends an email or message. You do that. That holds even if you ask it to.
+
+## What's inside
+
+The [beginner version](beginner/) is ready now: scheduled tasks in the Claude desktop app and a setup chat that fills everything in. No code. An [advanced version](advanced/) for people who use a terminal is coming soon, and your files will carry over.
 
 ## Recommended add-ons
 

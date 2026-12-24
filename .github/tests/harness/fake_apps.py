@@ -30,13 +30,16 @@ def text(t):
     m=re.search(r"<article.*?</article>",t,re.S) or re.search(r"<main.*?</main>",t,re.S); files=sorted(set(re.findall(r'href="(/%s/(?:blob|tree)/main/[^"#]+)"'%REPO,t)))
     b=m.group(0) if m else t; b=re.sub(r"<(script|style|svg).*?</\1>","",b,flags=re.S); b=re.sub(r"</(p|li|h\d|div|tr|pre)>","\n",b)
     b=html.unescape(re.sub(r"<[^>]+>","",b)); return "Links in this repo:\n"+"\n".join("https://github.com"+f for f in files)+"\n\n"+re.sub(r"\n\s*\n+","\n\n",b)
+def plain(t):
+    """Markdown the way the live GitHub page reads once it's turned into text: link names without their addresses, no bold or quote marks."""
+    t=re.sub(r"\[([^\]]+)\]\([^)]+\)",r"\1",t); return re.sub(r"(?m)^> ?","",t).replace("**","").replace("`","")
 def web(u):
     if BRANCH and REPO.lower() in u.lower():
         u=urllib.request.unquote(u); m=re.search(r"(?:/(?:blob|tree|raw)/(?:main|HEAD)|raw\.githubusercontent\.com/%s/(?:refs/heads/)?main)/?(.*?)(?:[?#].*)?$"%REPO,u); rel=(m.group(1) if m else "").strip("/"); p=os.path.normpath(os.path.join(BRANCH,rel))
         if not p.startswith(BRANCH) or not os.path.exists(p): return "404 Not Found"
-        if os.path.isfile(p): return open(p,errors="replace").read()
+        if os.path.isfile(p): c=open(p,errors="replace").read(); return plain(c) if p.endswith(".md") and "raw.githubusercontent.com" not in u and "/raw/" not in u else c
         L=["https://github.com/%s/%s/main/%s"%(REPO,"tree" if os.path.isdir(os.path.join(p,f)) else "blob",urllib.request.quote((rel+"/"+f).strip("/"))) for f in sorted(os.listdir(p)) if f not in(".git",".DS_Store",".claude")]
-        r=os.path.join(p,"README.md"); return "Links in this repo:\n"+"\n".join(L)+"\n\n"+(open(r).read() if os.path.exists(r) else "")
+        r=os.path.join(p,"README.md"); return "Links in this repo:\n"+"\n".join(L)+"\n\n"+(plain(open(r).read()) if os.path.exists(r) else "")
     if not re.match(r"https://(github\.com/Lily-Tewolde/|raw\.githubusercontent\.com/Lily-Tewolde/|support\.claude\.com/|claude\.com/)",u): return "This page couldn't be opened."
     try: t=urllib.request.urlopen(urllib.request.Request(urllib.request.quote(u,safe=":/?=&%#"),headers={"User-Agent":"Mozilla/5.0"}),timeout=30).read().decode("utf8","replace")
     except Exception as e: return f"Couldn't open it: {e}"
