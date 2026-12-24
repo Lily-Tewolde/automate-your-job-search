@@ -26,7 +26,7 @@ Then fill in what you can from the resume on your own:
 
 1. CLAUDE.md section 1: name, email, phone, LinkedIn, portfolio, city (to confirm later), years of experience (counted from the job dates) and highest education.
 2. My Resume Rules.md: the titles table (company, title, dates exactly as on the resume) and any numbers from the resume in the canonical numbers table.
-3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles and skills name the work the resume describes, not what it led to (writing a newsletter isn't "audience growth").
+3. A draft of 3 to 6 stories for story-bank.md, using only what the resume says (situation, action, result). Copy the facts, don't explain them. If the resume doesn't say why something was needed or what came of it, write "not on my resume" for that part. Never fill it in with a likely reason. Story titles and skills name the work the resume describes, not what it led to (writing a newsletter isn't "audience growth", and ordering supplies isn't "supply management"). For "Skills it shows", copy words I used or that are on my resume. If there aren't any, leave it blank.
 4. A shortlist of likely job titles and areas, to offer as choices later.
 
 If my email isn't on my resume, don't fill it in from my connected account. Ask which email I want on applications, and offer that one.
@@ -83,7 +83,8 @@ Tell me in one line that Claude fills the forms and I press submit, every time.
 1. Ask for any companies I'd love to work at (optional).
 2. For each one, find its careers page. If it uses Ashby, Greenhouse or Lever, add it to the table with its slug. If it uses something else, tell me it'll be found through my LinkedIn alerts or a web search instead.
 3. Add 3 to 5 more companies on Ashby, Greenhouse or Lever that hire for my titles in my locations, checking each jobs list loads. Don't go further. The daily runs add more every day.
-4. Show me the list so I can remove any.
+4. In "Why it's on my list", write what the company does and which of my own picks it matches, like "Payroll software, matches: small business software". If it matches none of my picks, leave the company out. Don't call something my area if I didn't pick it.
+5. Show me the list so I can remove any.
 
 **Stage 9. Tracker** (section 2)
 
@@ -125,4 +126,4 @@ Then have me do one safety step: in Claude, open my connectors, choose Gmail, op
 2. Show a table of anything still blank, with one line each on when it'll come up (for example "Portfolio link: the daily run asks the first time a form needs it").
 3. List my to-dos (like the LinkedIn playbook). Tell me that for a job I really want, I can say "Tailor my resume for this job" in any chat with this folder and paste the post.
 4. Suggest I run "Daily applications" once by hand now and stay nearby. Claude may ask before it uses a new site or uploads my resume. If I choose to always allow the job sites I trust, later runs won't stop to ask.
-5. Add an entry to the bottom of session-log.md saying setup was done today, listing what's blank and the to-dos.
+5. Read the files again first, so the summary and the log say what's really in them (how many answers were saved, and my work authorization in my words). Then add an entry to the bottom of session-log.md saying setup was done today, listing what's blank and the to-dos.
