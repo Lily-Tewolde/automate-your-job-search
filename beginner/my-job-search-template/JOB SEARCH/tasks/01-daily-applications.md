@@ -80,7 +80,7 @@ Write `shortlists/<today's date>/00 Connection notes.md` with one entry per role
 
 ## Step 8. Notify me
 
-Send me one notification. First line: "<N> filled and waiting for you: <X> ready to submit, <Y> need a look first." Then a short numbered list of each role and what it needs from me, the number of "Needs you" questions, and where to look (like `shortlists/2026-12-01`, not the full path). Use everyday words: no section numbers, and say "your rules file" instead of CLAUDE.md. If nothing qualified, just say that in one line.
+Send me one notification, here at the end. Send nothing earlier in the run, not even to say you've started (except to tell me the run can't go ahead). First line: "<N> filled and waiting for you: <X> ready to submit, <Y> need a look first." Then a short numbered list of each role and what it needs from me, the number of "Needs you" questions, and where to look (like `shortlists/2026-12-01`, not the full path). Use everyday words: no section numbers, and say "your rules file" instead of CLAUDE.md. If nothing qualified, just say that in one line.
 
 ## Step 9. Log it
 

@@ -107,7 +107,7 @@ Ask: Set up all four with the default times / Set them up, I'll pick the times /
 
 If you can create scheduled tasks here:
 
-1. Create every task I asked for straight away, in one go. Never hold one back, wait for a time to pass or ask me to come back later. If I leave now, they should all be there.
+1. Create every task I asked for straight away, in one go. Never hold one back, wait for a time to pass or ask me to come back later. If I leave now, they should all be there. That also goes for when I want something first, like seeing the company list, turning on LinkedIn alerts or not checking job boards yet: create the task anyway, then tell me how to pause it until I'm ready (open Scheduled, open the task and pause it). A paused task is easy to turn on. A missing one gets forgotten.
 2. Create each one using the text below the line in its prompt file, word for word. Pick minutes a few past the hour so they don't all start at once, and tell me the exact times.
 3. Choose my JOB SEARCH folder for each one. Choosing a folder turns on "Require this computer", which every task needs. If you can choose which connected apps a task gets, give it only what it needs: Gmail, Google Calendar, Google Sheets and Google Drive.
 4. Then check each task. If any isn't set to run on my computer or doesn't have the folder attached, tell me exactly what to do in the Claude desktop app for each one, one at a time: open Scheduled in the left sidebar, open the task, and choose the JOB SEARCH folder (that turns on "Require this computer"). A task that runs in the cloud can't see my folder or my Chrome, so this step matters.
